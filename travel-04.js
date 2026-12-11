@@ -104,7 +104,7 @@ window.travelLessons=window.travelLessons.concat([["Does the lunch special come 
 ["My child is between sizes right now.","우리 아이가 지금 두 사이즈의 중간 정도예요.","장소 · 아동복가게"],
 ["Will this fabric shrink much after the first wash?","이 원단은 첫 세탁 후 많이 줄어들까요?","장소 · 아동복가게"],
 ["Do these pajamas have flat seams for sensitive skin?","이 잠옷은 민감한 피부를 위해 솔기가 평평하게 처리되어 있나요?","장소 · 아동복가게"],
-["Can I buy replacement snaps for this onesie?","이 우주복에 사용할 교체용 스냅 단추를 살 수 있나요?","장소 · 아동복가게"],
+["Can I buy replacement snaps for this onesie?","이 아기용 바디수트에 사용할 교체용 똑딱단추를 살 수 있나요?","장소 · 아동복가게"],
 ["Are the items on display originals or replicas?","전시된 물품은 원본인가요, 복제품인가요?","장소 · 박물관"],
 ["Is the conservation lab visible to visitors?","관람객이 보존처리 연구실을 볼 수 있나요?","장소 · 박물관"],
 ["Can we reenter with the same admission ticket?","같은 입장권으로 재입장할 수 있나요?","장소 · 박물관"],
@@ -195,5 +195,12 @@ window.travelLessons=window.travelLessons.concat([["Does the lunch special come 
 ["Well begun is half done.","시작이 반이다.","명언 & 속담 · 시간·노력 격언"],
 ["Many a little makes a mickle.","작은 것이 모이면 큰 것이 된다.","명언 & 속담 · 시간·노력 격언"],
 ["Heaven helps those who help themselves.","하늘은 스스로 돕는 자를 돕는다.","명언 & 속담 · 성공·도전 격언"],
-["A smooth sea never made a skilled sailor.","잔잔한 바다는 능숙한 선원을 만들지 못한다.","명언 & 속담 · 성공·도전 격언"]
+["A smooth sea never made a skilled sailor.","잔잔한 바다는 능숙한 선원을 만들지 못한다.","명언 & 속담 · 성공·도전 격언"],
+["Does this train have a car with unreserved seating?","이 열차에 자유석 객차가 있나요?","여행 · 기차와 지하철"],
+["Which end of the platform is closest to car six?","승강장 어느 쪽 끝이 6호차와 가장 가까운가요?","여행 · 기차와 지하철"],
+["Can I interrupt my journey and continue on a later train?","중간에 여정을 멈췄다가 나중 열차로 계속 갈 수 있나요?","여행 · 기차와 지하철"],
+["Is this ticket valid on the express service as well?","이 승차권으로 급행열차도 이용할 수 있나요?","여행 · 기차와 지하철"],
+["Does the replacement bus leave from the station entrance?","대체 버스는 역 입구에서 출발하나요?","여행 · 기차와 지하철"],
+["Is there a step-free route between these two platforms?","이 두 승강장 사이에 계단 없이 이동할 수 있는 경로가 있나요?","여행 · 기차와 지하철"],
+["Will the conductor announce the station before we arrive?","도착하기 전에 차장이 역 이름을 안내하나요?","여행 · 기차와 지하철"]
 ]);
