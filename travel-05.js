@@ -2789,5 +2789,20 @@ window.travelLessons = window.travelLessons.concat([
 ["I'm willing to try again even if I don't get it right immediately.","바로 잘하지 못하더라도 다시 시도할 용의가 있어.","감정 · 용기"],
 ["I don't know how it will turn out, but I'm glad there's a chance.","결과는 모르지만 가능성이 있다는 게 기뻐.","감정 · 희망"],
 ["The movers need to know which items won't fit in the elevator.","이삿짐 업체에 엘리베이터에 들어가지 않는 물건이 무엇인지 알려야 해.","상황 · 이사"],
-["I've labeled the boxes by the room they'll go into.","상자마다 들어갈 방을 표시해 뒀어.","상황 · 이사"]
+["I've labeled the boxes by the room they'll go into.","상자마다 들어갈 방을 표시해 뒀어.","상황 · 이사"],
+["The empty locker still has someone else's padlock on it.","빈 사물함에 아직 다른 사람의 자물쇠가 걸려 있어.","상황 · 운동 · 헬스"],
+["The treadmill display counts the cooldown as a separate interval.","러닝머신 화면에는 정리 운동이 별도의 구간으로 집계돼.","상황 · 운동 · 유산소"],
+["I had to shorten my stride on the uneven gravel path.","고르지 않은 자갈길에서는 보폭을 줄여야 했어.","상황 · 운동 · 러닝"],
+["The stock reduced faster than I expected in this wide saucepan.","이 넓은 소스팬에서는 육수가 예상보다 빨리 졸아들었어.","상황 · 요리 · 조리도구"],
+["The pastry brush is shedding bristles onto the dough.","페이스트리용 붓에서 털이 빠져 반죽에 붙고 있어.","상황 · 요리 · 베이킹"],
+["The game shows my old username on the friends list.","게임의 친구 목록에 내 이전 사용자 이름이 표시돼.","상황 · 게임 · 온라인 협동"],
+["I can hear the voice chat but none of the game sound effects.","음성 채팅은 들리는데 게임 효과음은 하나도 안 들려.","상황 · 게임 · 장비·설정"],
+["Our carrier needs the pallet dimensions including the overhang.","운송업체에서 돌출 부분을 포함한 팔레트 치수를 요구합니다.","비즈니스 · 물류·무역"],
+["The updated drawing has no revision mark next to the altered opening.","수정된 도면에서 변경된 개구부 옆에 개정 표시가 없습니다.","비즈니스 · 건축설계"],
+["The sample label peeled off during the humidity test.","습도 시험 중 시료 라벨이 떨어졌습니다.","비즈니스 · 품질관리"],
+["Will I need to return to the clinic to have the dressing removed?","드레싱을 제거하려면 병원에 다시 와야 하나요?","장소 · 병원"],
+["The airport has two baggage offices on opposite sides of arrivals.","공항 입국장 양쪽에 수하물 사무실이 하나씩 있습니다.","여행 · 입국 및 수하물"],
+["I'm embarrassed that I kept mispronouncing her name without realizing it.","모르는 사이에 그녀의 이름을 계속 잘못 발음해서 민망해.","감정 · 당혹감"],
+["The best is the enemy of the good.","최선을 지나치게 추구하다 보면 충분히 좋은 결과마저 놓칠 수 있다.","명언 & 속담 · 영어 속담"],
+["A creaking door hangs long on its hinges.","삐걱거리는 문이 오래 달려 있듯 허약해 보이는 사람도 오래 살 수 있다.","명언 & 속담 · 영어 속담"]
 ]);
