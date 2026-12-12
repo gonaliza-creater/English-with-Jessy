@@ -5493,5 +5493,1055 @@ window.travelLessons=window.travelLessons.concat([
     "The more I focus on small improvements, the less overwhelming my goals seem.",
     "작은 개선에 집중할수록 목표가 덜 벅차게 느껴져요.",
     "감정 · 인생 목표"
+  ],
+  [
+    "Would you mind holding the bowl steady while I whisk the eggs?",
+    "제가 달걀을 휘젓는 동안 그릇을 움직이지 않게 잡아 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind swapping that plastic spatula for a silicone one?",
+    "그 플라스틱 뒤집개를 실리콘 제품으로 바꿔 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind setting the strainer over a deep pot?",
+    "깊은 냄비 위에 거름망을 올려 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind wiping the handle before you put the knife away?",
+    "칼을 보관하기 전에 손잡이를 닦아 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind loosening the lid with a rubber grip?",
+    "고무 그립으로 뚜껑을 느슨하게 해 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind keeping the measuring cups dry until I need them?",
+    "제가 사용할 때까지 계량컵을 마른 상태로 두어 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind placing the cooling rack on a sheet pan?",
+    "식힘망을 오븐용 팬 위에 올려 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind passing me the small offset spatula?",
+    "작은 굽은 스패튤러를 건네주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind moving the cutting board away from the burner?",
+    "도마를 화구에서 떨어진 곳으로 옮겨 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "Would you mind checking whether the thermometer has a low battery?",
+    "온도계 배터리가 부족한지 확인해 주시겠어요?",
+    "상황 · 요리 · 조리도구"
+  ],
+  [
+    "What concerns me is the residue that remains after the peel test.",
+    "제가 우려하는 것은 박리 시험 후 남는 잔류물입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is how quickly the coating loses its gloss.",
+    "제가 우려하는 것은 코팅의 광택이 얼마나 빨리 사라지는지입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is that the defect only appears near the end of the roll.",
+    "제가 걱정하는 것은 결함이 롤의 끝부분에서만 나타난다는 점입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is the lack of traceability for the rejected batch.",
+    "제가 우려하는 것은 불합격 배치의 추적성이 부족하다는 점입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is whether the sample was conditioned long enough.",
+    "제가 걱정하는 것은 샘플이 충분한 시간 동안 상태 조절을 거쳤는지입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is the gap between the two laboratories' readings.",
+    "제가 우려하는 것은 두 시험실 측정값의 차이입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is that our inspection misses defects under clear film.",
+    "제가 걱정하는 것은 검사에서 투명 필름 아래 결함을 놓친다는 점입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is the unstable tension during a roll change.",
+    "제가 우려하는 것은 롤 교체 중 불안정한 장력입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is how the supplier handles returned material.",
+    "제가 우려하는 것은 공급업체가 반품 자재를 처리하는 방식입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "What concerns me is the absence of a documented acceptance limit.",
+    "제가 걱정하는 것은 문서화된 합격 기준이 없다는 점입니다.",
+    "비즈니스 · 품질관리"
+  ],
+  [
+    "Do you happen to know which exit has an elevator to the curb?",
+    "혹시 어느 출구에 도로변으로 내려가는 엘리베이터가 있는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know whether this shuttle accepts contactless cards?",
+    "혹시 이 셔틀에서 비접촉식 카드 결제가 가능한지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know where the oversized baggage counter is?",
+    "혹시 대형 수하물 접수대가 어디인지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know how often the parking tram runs?",
+    "혹시 주차장 셔틀이 얼마나 자주 운행하는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know if the rental car return has moved?",
+    "혹시 렌터카 반납 장소가 옮겨졌는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know which road avoids the construction zone?",
+    "혹시 어느 도로로 가면 공사 구간을 피할 수 있는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know when the terminal connector reopens?",
+    "혹시 터미널 연결 통로가 언제 다시 열리는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know where I can meet a prearranged driver?",
+    "혹시 미리 예약한 운전기사를 어디서 만날 수 있는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know how far the rideshare pickup zone is from here?",
+    "혹시 차량 호출 서비스 승차 구역이 여기서 얼마나 먼지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "Do you happen to know whether the express train serves both terminals?",
+    "혹시 급행열차가 두 터미널 모두에 정차하는지 아세요?",
+    "여행 · 공항 이동"
+  ],
+  [
+    "The more I track my spending, the clearer my savings goals become.",
+    "지출을 기록할수록 저축 목표가 더 명확해져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I speak English at work, the less I worry about making mistakes.",
+    "직장에서 영어를 많이 할수록 실수를 덜 걱정하게 돼요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I learn about home ownership, the better prepared I feel to buy a place.",
+    "주택 소유에 대해 배울수록 집을 살 준비가 더 잘 되어 있다고 느껴요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I invest in my health, the stronger my confidence becomes.",
+    "건강에 투자할수록 자신감이 더 강해져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I explore different careers, the clearer my priorities become.",
+    "다양한 직업을 탐색할수록 우선순위가 명확해져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I simplify my daily routine, the more energy I have for creative work.",
+    "일과를 단순하게 만들수록 창작에 쓸 에너지가 더 많아져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I listen to my parents' stories, the closer I feel to them.",
+    "부모님의 이야기를 들을수록 더 가까워지는 기분이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I build an emergency fund, the less vulnerable I feel to setbacks.",
+    "비상금을 마련할수록 어려움에 덜 취약하다고 느껴요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I travel independently, the better I become at adapting to change.",
+    "혼자 여행할수록 변화에 적응하는 능력이 좋아져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The more I ask for constructive feedback, the easier it becomes to improve my skills.",
+    "건설적인 피드백을 요청할수록 실력 향상이 쉬워져요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "In light of the new insurance requirements, we need to review the liability clause.",
+    "새로운 보험 요건을 고려하여 책임 조항을 검토해야 합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the shorter lead time, we can reconsider the minimum order quantity.",
+    "단축된 납기를 고려하여 최소 주문 수량을 재검토할 수 있습니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the currency fluctuations, the quotation will remain valid for ten days.",
+    "환율 변동을 고려하여 견적은 열흘간 유효합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the unresolved warranty claim, we propose a temporary payment arrangement.",
+    "미해결 보증 청구 건을 고려하여 임시 지급 방안을 제안합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the site restrictions, the installation responsibilities must be clarified.",
+    "현장 제약을 고려하여 설치 책임을 명확히 해야 합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the revised forecast, the parties agreed to adjust the annual volume commitment.",
+    "수정된 수요 예측을 고려하여 양측은 연간 물량 약정을 조정하기로 했습니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the missing attachments, we cannot treat the draft as complete.",
+    "첨부 문서가 누락된 점을 고려하면 초안이 완성되었다고 볼 수 없습니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the extended trial period, the acceptance date needs to be updated.",
+    "연장된 시험 기간을 고려하여 검수일을 갱신해야 합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the change in ownership, both parties must confirm the authorized signatories.",
+    "소유권 변경을 고려하여 양측은 권한 있는 서명자를 확인해야 합니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "In light of the revised delivery terms, freight charges will be listed separately.",
+    "수정된 인도 조건을 고려하여 운임은 별도로 기재할 예정입니다.",
+    "비즈니스 · 계약"
+  ],
+  [
+    "Is there any way to receive the test results through the patient portal?",
+    "환자 포털을 통해 검사 결과를 받을 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to request a quieter waiting area?",
+    "좀 더 조용한 대기 공간을 요청할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to check whether my referral arrived?",
+    "제 진료 의뢰서가 도착했는지 확인할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to update my medication list before the visit?",
+    "진료 전에 복용 약 목록을 갱신할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to obtain an itemized receipt for my insurance claim?",
+    "보험금 청구용 상세 영수증을 발급받을 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to speak with the nurse about the preparation instructions?",
+    "검사 준비 안내에 대해 간호사와 이야기할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to arrange an interpreter for the consultation?",
+    "진료 상담에 통역사를 배정받을 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to request a copy of the imaging report?",
+    "영상 검사 판독 보고서 사본을 요청할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to change the contact number on my chart?",
+    "제 진료 기록에 있는 연락처를 변경할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "Is there any way to find out which entrance is wheelchair accessible?",
+    "어느 입구가 휠체어 접근이 가능한지 확인할 방법이 있나요?",
+    "장소 · 병원 · 진료"
+  ],
+  [
+    "What if we start with a walk before the first interval?",
+    "첫 인터벌 전에 걷기부터 시작하면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if the trail is flooded after last night's rain?",
+    "어젯밤 비 때문에 산책로가 물에 잠겼다면 어쩌죠?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if I need a rest day before the race?",
+    "대회 전에 하루 쉬어야 하면 어쩌죠?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if we move our long run to Sunday morning?",
+    "장거리 달리기를 일요일 아침으로 옮기면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if my watch loses its GPS signal in the tunnel?",
+    "터널에서 시계의 GPS 신호가 끊기면 어쩌죠?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if we choose a flatter course for the recovery run?",
+    "회복 달리기에는 더 평탄한 코스를 선택하면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if the water fountain near the park is out of service?",
+    "공원 근처 식수대가 고장 났다면 어쩌죠?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if I keep the pace conversational instead of chasing a record?",
+    "기록을 쫓는 대신 대화할 수 있는 속도로 달리면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if we turn around at the bridge to avoid the roadwork?",
+    "도로 공사를 피하려고 다리에서 돌아오면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "What if the group splits into two different pace groups?",
+    "모임을 두 가지 페이스 그룹으로 나누면 어떨까요?",
+    "상황 · 운동 · 러닝"
+  ],
+  [
+    "I was wondering if this game supports separate audio outputs.",
+    "혹시 이 게임이 별도의 오디오 출력을 지원하는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if the controller settings carry over to another profile.",
+    "혹시 컨트롤러 설정이 다른 프로필에도 적용되는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if we could disable the screen shake.",
+    "혹시 화면 흔들림 효과를 끌 수 있는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if the game has a colorblind accessibility mode.",
+    "혹시 게임에 색각 이상 접근성 모드가 있는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if the subtitles can be enlarged independently.",
+    "혹시 자막 크기를 별도로 키울 수 있는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if the frame rate drops when voice chat is active.",
+    "음성 채팅이 활성화되면 프레임률이 떨어지는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if there's a way to export the key bindings.",
+    "키 설정을 내보낼 방법이 있는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if this monitor supports variable refresh rates.",
+    "혹시 이 모니터가 가변 주사율을 지원하는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if the game remembers my push-to-talk setting.",
+    "혹시 게임이 눌러서 말하기 설정을 기억하는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I was wondering if we could adjust the interface scale without restarting.",
+    "재시작하지 않고 인터페이스 크기를 조절할 수 있는지 궁금했어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "The rebar cage needs additional ties near the corner.",
+    "철근망 모서리 근처에 추가 결속이 필요합니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "These rebar ties should not interfere with the required concrete cover.",
+    "이 철근 결속선은 필요한 콘크리트 피복 두께를 방해하면 안 됩니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "We found a loose rebar tie during the pre-pour inspection.",
+    "타설 전 검사에서 느슨한 철근 결속선을 발견했습니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "The rebar spacing is correct, but several ties are missing.",
+    "철근 간격은 정확하지만 결속선 몇 개가 빠져 있습니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "Let's check the rebar ties before the concrete crew arrives.",
+    "콘크리트 작업팀이 도착하기 전에 철근 결속 상태를 확인합시다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "The rebar cage shifted because a temporary tie came loose.",
+    "임시 결속선이 풀려 철근망이 움직였습니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "Keep the ends of the rebar ties away from the formwork.",
+    "철근 결속선 끝부분이 거푸집에 닿지 않게 하세요.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "The rebar ties must hold the bars in position during placement.",
+    "철근 결속선은 콘크리트를 타설하는 동안 철근을 제자리에 유지해야 합니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "We need to replace the damaged tie before lowering the rebar cage.",
+    "철근망을 내리기 전에 손상된 결속선을 교체해야 합니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "The foreman marked the section of rebar that still needs tying.",
+    "현장 반장이 아직 결속이 필요한 철근 구간을 표시했습니다.",
+    "직업별 영어 · 건축·건설 · 철근공"
+  ],
+  [
+    "The wallpaper seam opened slightly as the adhesive dried.",
+    "접착제가 마르면서 벽지 이음매가 조금 벌어졌습니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "We should inspect the wallpaper seam under natural light.",
+    "자연광 아래에서 벽지 이음매를 검사해야 합니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The wallpaper seam falls directly behind the light switch.",
+    "벽지 이음매가 전등 스위치 바로 뒤에 위치합니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "A small bubble has formed next to the wallpaper seam.",
+    "벽지 이음매 옆에 작은 기포가 생겼습니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "Avoid stretching the paper when aligning the wallpaper seams.",
+    "벽지 이음매를 맞출 때 벽지를 늘리지 마세요.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The wallpaper seam is more noticeable on the textured section.",
+    "질감이 있는 부분에서 벽지 이음매가 더 눈에 띕니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The wallpaper seam needs to be pressed with a suitable roller.",
+    "벽지 이음매를 적합한 롤러로 눌러야 합니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "We adjusted the layout so the wallpaper seam avoids the corner.",
+    "벽지 이음매가 모서리를 피하도록 배치를 조정했습니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The customer pointed out a raised wallpaper seam near the ceiling.",
+    "고객이 천장 근처에 들뜬 벽지 이음매를 지적했습니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The wallpaper seams look even now that the paste has settled.",
+    "풀이 안정된 지금은 벽지 이음매가 고르게 보입니다.",
+    "직업별 영어 · 건축·건설 · 도배공"
+  ],
+  [
+    "The handoff included the patient's reported allergies.",
+    "환자 인계에는 환자가 알린 알레르기 정보가 포함되었습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "We should clarify the timeline before the emergency department handoff.",
+    "응급실 인계 전에 시간 경과를 명확하게 정리해야 합니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "The handoff report lists the medications given before arrival.",
+    "인계 보고서에는 도착 전에 투여한 약물이 기재되어 있습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "I'll mention the change in symptoms during the handoff.",
+    "인계할 때 증상의 변화를 언급하겠습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "The receiving nurse asked for a brief verbal handoff.",
+    "인수 간호사가 간단한 구두 인계를 요청했습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "The handoff was interrupted, so we repeated the essential information.",
+    "인계가 중단되어 핵심 정보를 다시 전달했습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "Please include the patient's baseline mobility in the handoff.",
+    "인계 내용에 환자의 평소 이동 능력을 포함해 주세요.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "The handoff should distinguish observed findings from the patient's description.",
+    "인계 시 관찰 소견과 환자가 설명한 내용을 구별해야 합니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "We confirmed the receiving team's name after the handoff.",
+    "인계 후 환자를 인수한 팀의 이름을 확인했습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "The written handoff records the time of our last assessment.",
+    "서면 인계에는 마지막 평가 시간이 기록되어 있습니다.",
+    "직업별 영어 · 의료·보건 · 응급구조사"
+  ],
+  [
+    "Packet loss appears only when traffic crosses the secondary link.",
+    "트래픽이 보조 회선을 통과할 때만 패킷 손실이 나타납니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "The monitoring graph shows intermittent packet loss overnight.",
+    "모니터링 그래프에 밤사이 간헐적인 패킷 손실이 표시됩니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "We ruled out packet loss on the local switch.",
+    "로컬 스위치에서의 패킷 손실 가능성을 배제했습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "The conference call became choppy as packet loss increased.",
+    "패킷 손실이 늘어나면서 화상 회의 음성이 끊기기 시작했습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "Let's compare packet loss before and after the maintenance window.",
+    "유지보수 시간 전후의 패킷 손실을 비교합시다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "Packet loss on the wireless segment doesn't appear on the wired test.",
+    "무선 구간의 패킷 손실은 유선 테스트에서 나타나지 않습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "The carrier requested timestamps for each packet loss incident.",
+    "통신사업자가 각 패킷 손실 발생 시각을 요청했습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "The new route reduced latency but did not eliminate packet loss.",
+    "새 경로는 지연 시간을 줄였지만 패킷 손실을 없애지는 못했습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "The alert threshold for packet loss needs to reflect normal traffic conditions.",
+    "패킷 손실 경보 임계값은 정상적인 트래픽 조건을 반영해야 합니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "We recorded packet loss separately from connection failures.",
+    "패킷 손실과 연결 실패를 구분하여 기록했습니다.",
+    "직업별 영어 · IT·AI · 네트워크 관리자"
+  ],
+  [
+    "Let the cookie dough rest in the refrigerator until it's firm enough to scoop.",
+    "쿠키 반죽을 떠낼 수 있을 만큼 단단해질 때까지 냉장고에 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the pie crust rest before trimming the edges.",
+    "가장자리를 다듬기 전에 파이 반죽을 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the pastry rest on the counter while the oven preheats.",
+    "오븐을 예열하는 동안 페이스트리 반죽을 조리대에 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the bread rest on a rack before slicing it.",
+    "빵을 썰기 전에 식힘망에 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the pancake batter rest while you prepare the toppings.",
+    "토핑을 준비하는 동안 팬케이크 반죽을 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the tart shell rest in the refrigerator before baking.",
+    "타르트 틀에 넣은 반죽을 굽기 전에 냉장고에 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the biscuit dough rest briefly after cutting out the rounds.",
+    "비스킷 반죽을 둥글게 찍어낸 후 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the rolled dough rest if it keeps springing back.",
+    "밀어 편 반죽이 계속 오그라들면 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the cake rest in the pan until it releases easily.",
+    "케이크가 틀에서 쉽게 빠질 때까지 잠시 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Let the pizza dough rest under a clean towel while you grate the cheese.",
+    "치즈를 가는 동안 피자 반죽을 깨끗한 수건 아래에 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Brace your core before you unrack the bar.",
+    "바벨을 랙에서 꺼내기 전에 몸통에 힘을 주세요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "I find it easier to brace my core when my feet are planted firmly.",
+    "발을 단단히 디디면 몸통에 힘을 주기가 더 쉬워요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "Remember to brace your core during the controlled lowering phase.",
+    "통제하며 내려가는 구간에도 몸통에 힘을 주는 것을 잊지 마세요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "I'm practicing how to brace my core without shrugging my shoulders.",
+    "어깨를 으쓱하지 않고 몸통에 힘을 주는 연습을 하고 있어요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "She learned to brace her core before changing the direction of the movement.",
+    "그녀는 동작 방향을 바꾸기 전에 몸통에 힘을 주는 방법을 배웠어요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "It's harder to brace my core when I rush through the setup.",
+    "준비 자세를 서두르면 몸통에 힘을 주기가 더 어려워요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "The coach reminded us to brace our cores before each repetition.",
+    "코치가 매 반복 동작 전에 몸통에 힘을 주라고 상기시켰어요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "I need to brace my core more consistently during this exercise.",
+    "이 운동을 하는 동안 몸통에 더 일관되게 힘을 줘야 해요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "Try to brace your core before you reach for the dumbbell.",
+    "덤벨을 잡으려고 손을 뻗기 전에 몸통에 힘을 줘 보세요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "He paused to brace his core before beginning the next set.",
+    "그는 다음 세트를 시작하기 전에 잠시 멈춰 몸통에 힘을 주었어요.",
+    "상황 · 운동 · 웨이트"
+  ],
+  [
+    "Can you cover for me while I adjust my audio settings?",
+    "내가 오디오 설정을 조절하는 동안 내 역할을 대신해 줄래?",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "I'll cover for our teammate until she reconnects.",
+    "팀원이 다시 접속할 때까지 내가 그녀의 역할을 대신할게.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "Thanks for covering for me while my controller was charging.",
+    "내 컨트롤러가 충전되는 동안 대신 맡아 줘서 고마워.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "We can cover for him until the next round starts.",
+    "다음 라운드가 시작될 때까지 우리가 그를 대신할 수 있어.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "Someone needs to cover for the player who stepped away.",
+    "자리를 비운 플레이어를 누군가 대신해야 해.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "I can cover for you if your connection becomes unstable again.",
+    "네 연결이 다시 불안정해지면 내가 대신 맡을 수 있어.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "She covered for me while I read the mission instructions.",
+    "내가 임무 안내를 읽는 동안 그녀가 내 역할을 대신했어.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "Let's cover for each other when someone needs a break.",
+    "누군가 휴식이 필요할 때 서로 대신 맡아 주자.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "He offered to cover for the new player during the practice round.",
+    "그가 연습 라운드에서 신규 플레이어를 대신해 주겠다고 했어.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "Could you cover for me until I finish updating my controls?",
+    "내가 조작 설정을 갱신할 때까지 대신 맡아 줄 수 있어?",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "I'm saving up for a down payment so I can finally buy my own home.",
+    "드디어 내 집을 마련할 수 있도록 계약 및 초기 구입 자금을 모으고 있어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "We've been saving up for a trip with our parents.",
+    "부모님과 함께 여행할 돈을 모아 왔어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I want to save up for a small workshop of my own.",
+    "나만의 작은 작업실을 마련할 돈을 모으고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "She's saving up for a career training program instead of buying a new car.",
+    "그녀는 새 차를 사는 대신 직업 훈련 과정에 쓸 돈을 모으고 있어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I'm hoping to save up for a year of living expenses.",
+    "1년 치 생활비를 모으고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "He's saving up for a studio where he can record music.",
+    "그는 음악을 녹음할 수 있는 스튜디오를 마련하려고 돈을 모으고 있어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I'd like to save up for a course that will help me change careers.",
+    "이직에 도움이 될 강좌를 들을 돈을 모으고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "We're saving up for a more accessible home for our family.",
+    "가족이 더 편하게 이용할 수 있는 집을 마련하려고 돈을 모으고 있어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I've started saving up for a long break after retirement.",
+    "은퇴 후 긴 휴식을 위해 돈을 모으기 시작했어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I'm determined to save up for the equipment I need to start my business.",
+    "창업에 필요한 장비를 마련할 돈을 꼭 모으겠어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "Adhesive can build up on the edge of the coating head.",
+    "코팅 헤드 가장자리에 접착제가 쌓일 수 있습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Residue builds up faster when the cleaning interval is extended.",
+    "청소 간격이 길어지면 잔류물이 더 빨리 쌓입니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Static charge may build up as the film passes over the rollers.",
+    "필름이 롤러를 통과할 때 정전기가 축적될 수 있습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Pressure started to build up upstream of the clogged filter.",
+    "막힌 필터의 상류에서 압력이 쌓이기 시작했습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Condensation can build up inside an inadequately insulated duct.",
+    "단열이 불충분한 덕트 내부에 응축수가 쌓일 수 있습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Fine particles have built up around the sensor housing.",
+    "센서 하우징 주변에 미세 입자가 쌓였습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Heat tends to build up when the ventilation openings are obstructed.",
+    "환기구가 막히면 열이 축적되는 경향이 있습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "A thin layer of coating material built up on the guide roller.",
+    "가이드 롤러에 코팅액이 얇게 축적되었습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Moisture may build up beneath the protective wrapping during storage.",
+    "보관 중 보호 포장 아래에 습기가 찰 수 있습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "The operator noticed that debris was building up near the slitter.",
+    "작업자가 슬리터 근처에 이물질이 쌓이고 있는 것을 발견했습니다.",
+    "비즈니스 · 제조"
+  ],
+  [
+    "Please make sure the room has a working smoke detector.",
+    "객실에 작동하는 연기 감지기가 있는지 확인해 주세요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I'll make sure my luggage is labeled before leaving it with the bell desk.",
+    "벨 데스크에 맡기기 전에 짐에 이름표가 붙어 있는지 확인할게요.",
+    "여행 · 호텔"
+  ],
+  [
+    "Can you make sure the extra blanket is delivered before bedtime?",
+    "잠자리에 들기 전에 여분 담요가 전달되도록 해 주실 수 있나요?",
+    "여행 · 호텔"
+  ],
+  [
+    "We need to make sure the deposit has been released.",
+    "보증금 결제 보류가 해제되었는지 확인해야 해요.",
+    "여행 · 호텔"
+  ],
+  [
+    "Please make sure our rooms are on the same floor.",
+    "우리 객실이 같은 층에 배정되도록 해 주세요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I'll make sure the front desk has our updated arrival time.",
+    "프런트에 변경된 도착 시간이 전달되었는지 확인할게요.",
+    "여행 · 호텔"
+  ],
+  [
+    "Could you make sure the invoice includes the parking fee?",
+    "청구서에 주차 요금이 포함되어 있는지 확인해 주시겠어요?",
+    "여행 · 호텔"
+  ],
+  [
+    "Let's make sure the safe is empty before checking out.",
+    "체크아웃 전에 금고가 비어 있는지 확인합시다.",
+    "여행 · 호텔"
+  ],
+  [
+    "I want to make sure the airport transfer is booked for the correct terminal.",
+    "공항 이동 차량이 올바른 터미널로 예약되었는지 확인하고 싶어요.",
+    "여행 · 호텔"
+  ],
+  [
+    "Please make sure the room isn't serviced while we're attending the online meeting.",
+    "온라인 회의에 참석하는 동안 객실 청소가 이루어지지 않도록 해 주세요.",
+    "여행 · 호텔"
+  ],
+  [
+    "The sofa won't fit through the doorway with its legs attached.",
+    "소파 다리가 붙어 있으면 출입문을 통과할 수 없어요.",
+    "상황 · 이사"
+  ],
+  [
+    "Will the refrigerator fit through the service entrance without removing the handles?",
+    "냉장고 손잡이를 떼지 않고 서비스 출입구를 통과할 수 있을까요?",
+    "상황 · 이사"
+  ],
+  [
+    "The wardrobe panels should fit through the stairwell individually.",
+    "옷장 패널은 하나씩 계단 통로를 통과할 수 있을 거예요.",
+    "상황 · 이사"
+  ],
+  [
+    "I'm not sure the mattress will fit through the narrow hallway.",
+    "매트리스가 좁은 복도를 통과할 수 있을지 모르겠어요.",
+    "상황 · 이사"
+  ],
+  [
+    "Measure the crate to see whether it will fit through the elevator doors.",
+    "상자가 엘리베이터 문을 통과할 수 있는지 치수를 재 보세요.",
+    "상황 · 이사"
+  ],
+  [
+    "The desk fit through the entrance once we removed the drawers.",
+    "서랍을 빼니 책상이 출입구를 통과했어요.",
+    "상황 · 이사"
+  ],
+  [
+    "The moving cart won't fit through the gap between the parked cars.",
+    "운반 카트가 주차된 차량 사이의 틈을 통과할 수 없어요.",
+    "상황 · 이사"
+  ],
+  [
+    "Can the bookshelf fit through the corridor if we turn it sideways?",
+    "책장을 옆으로 돌리면 복도를 통과할 수 있을까요?",
+    "상황 · 이사"
+  ],
+  [
+    "The washing machine should fit through the utility room door with a little clearance.",
+    "세탁기가 다용도실 문을 약간의 여유를 두고 통과할 수 있을 거예요.",
+    "상황 · 이사"
+  ],
+  [
+    "We checked whether the headboard would fit through the landing.",
+    "침대 머리판이 계단참을 통과할 수 있는지 확인했어요.",
+    "상황 · 이사"
+  ],
+  [
+    "Does this bandage come in a roll that I can cut to size?",
+    "이 붕대는 필요한 크기로 자를 수 있는 롤 형태로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Does the oral thermometer come in a protective case?",
+    "구강 체온계에 보호 케이스가 포함되어 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Do these gloves come in a powder-free version?",
+    "이 장갑은 파우더가 없는 제품으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Does this skin cream come in a fragrance-free formula?",
+    "이 피부 크림은 무향 제품으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Do the reusable cold packs come in a larger size?",
+    "재사용 냉찜질 팩은 더 큰 크기로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Does this saline spray come in a travel-sized bottle?",
+    "이 식염수 스프레이는 여행용 크기 병으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Do these adhesive dressings come in individually wrapped packages?",
+    "이 접착성 드레싱은 개별 포장으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Does the pill organizer come in a version with larger compartments?",
+    "이 약 보관함은 칸이 더 큰 제품으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Does this wrist support come in a left-handed version?",
+    "이 손목 보호대는 왼손용으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Do these earplugs come in different levels of noise reduction?",
+    "이 귀마개는 소음 감소 수준이 다른 제품으로도 나오나요?",
+    "장소 · 약국"
+  ],
+  [
+    "Wipe down the refrigerator handle after handling raw ingredients.",
+    "날식재료를 만진 후 냉장고 손잡이를 닦으세요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "I'll wipe down the outside of the spice jars before putting them away.",
+    "향신료 통을 보관하기 전에 겉면을 닦을게요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "We need to wipe down the prep table before starting the next batch.",
+    "다음 조리 분량을 시작하기 전에 준비대를 닦아야 해요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "Wipe down the sink area after washing the vegetables.",
+    "채소를 씻은 후 싱크대 주변을 닦으세요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "She wiped down the mixer once it was unplugged.",
+    "그녀는 믹서의 전원 플러그를 뺀 뒤 겉면을 닦았어요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "Let's wipe down the cabinet doors where the oil splattered.",
+    "기름이 튄 수납장 문을 닦읍시다.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "He wiped down the kitchen scale before weighing the next ingredient.",
+    "그는 다음 식재료의 무게를 재기 전에 주방 저울을 닦았어요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "Please wipe down the dining table before setting out the plates.",
+    "접시를 놓기 전에 식탁을 닦아 주세요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "I wiped down the tray after removing the spilled sauce.",
+    "흘린 소스를 제거한 후 쟁반을 닦았어요.",
+    "상황 · 요리 · 위생"
+  ],
+  [
+    "Remember to wipe down the food storage containers before returning them to the shelf.",
+    "식품 보관 용기를 선반에 다시 넣기 전에 겉면을 닦는 것을 잊지 마세요.",
+    "상황 · 요리 · 위생"
   ]
 ]);
