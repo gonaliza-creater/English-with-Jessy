@@ -774,7 +774,7 @@ window.travelLessons=window.travelLessons.concat([["My voice feels a little dry 
 ["What concerns me is that the defect disappears when the machine slows down.","제가 우려하는 점은 설비 속도를 줄이면 결함이 사라진다는 것입니다.","비즈니스 · 제조"],
 ["Would it be possible to print the medication list in a larger font?","약 목록을 더 큰 글씨로 인쇄해 주실 수 있을까요?","장소 · 약국"],
 ["Would it be possible to contact my prescriber about the missing instructions?","누락된 복용 지침에 대해 처방 의료진에게 연락해 주실 수 있을까요?","장소 · 약국"],
-["Would it be possible to arrange a delivery for someone who cannot leave home?","외출할 수 없는 사람을 위해 배송을주선할 수 있을까요?","장소 · 약국"],
+["Would it be possible to arrange a delivery for someone who cannot leave home?","외출할 수 없는 사람을 위해 배송을 주선할 수 있을까요?","장소 · 약국"],
 ["Would it be possible to check whether this product contains the ingredient I'm allergic to?","이 제품에 제가 알레르기가 있는 성분이 들어 있는지 확인해 주실 수 있을까요?","장소 · 약국"],
 ["Would it be possible to have each prescription labeled with its intended purpose?","각 처방약에 사용 목적을 표시해 주실 수 있을까요?","장소 · 약국"],
 ["The more evenly I pace myself, the less exhausted I feel at the finish.","속도를 고르게 유지할수록 결승점에서 덜 지쳐요.","상황 · 운동 · 러닝"],
