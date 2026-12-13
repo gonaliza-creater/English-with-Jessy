@@ -1592,5 +1592,15 @@ window.travelLessons = window.travelLessons.concat([["I walk.","저는 걸어요
 ["The bread crumbled.","빵이 부스러졌어요.","생활영어"],
 ["The wheels spun.","바퀴가 돌았어요.","생활영어"],
 ["My voice cracked.","제 목소리가 갈라졌어요.","생활영어"],
-["The tile feels cold.","타일이 차갑게 느껴져요.","생활영어"]
+["The tile feels cold.","타일이 차갑게 느껴져요.","생활영어"],
+["All's well that ends well.","끝이 좋으면 다 좋아요.","명언 & 속담 · 인생·지혜 명언"],
+["When the cat's away, the mice will play.","감시하는 사람이 없으면 사람들은 마음대로 행동해요.","명언 & 속담 · 사랑·인간관계 격언"],
+["Where there's a will, there's a way.","뜻이 있는 곳에 길이 있어요.","명언 & 속담 · 성공·도전 격언"],
+["Pay as you go.","비용은 발생할 때마다 지불하세요.","명언 & 속담 · 인생·지혜 명언"],
+["The handrail ends before the last two steps.","난간이 마지막 두 계단에 이르기 전에 끊겨 있어요.","장소 · 관리사무소"],
+["Could you print the receipt without the loyalty card number?","적립 카드 번호를 제외하고 영수증을 출력해 주시겠어요?","상황 · 결제"],
+["Please leave the second signature field blank until your supervisor reviews the form.","상사가 양식을 검토할 때까지 두 번째 서명란을 공란으로 두세요.","비즈니스 · 회사생활"],
+["My class pass is valid for evening sessions only.","제 수강증은 저녁 수업에만 사용할 수 있어요.","비즈니스 · 교육"],
+["I found the internship posting in the college newspaper's job listings.","대학 신문의 구인란에서 인턴 모집 공고를 찾았어요.","장소 · 신문사"],
+["The editor shortened my letter before publishing it on the letters page.","편집자가 제 글을 줄인 뒤 독자 투고란에 게재했어요.","장소 · 신문사"]
 ]);
