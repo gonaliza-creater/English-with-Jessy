@@ -1584,5 +1584,13 @@ window.travelLessons = window.travelLessons.concat([["I walk.","저는 걸어요
 ["Let me know when you're back from your connection issue.","연결 문제를 해결하고 돌아오면 알려줘.","상황 · 게임 · 게임 채팅"],
 ["I muted the party chat but kept the game audio on.","파티 채팅은 음소거했지만 게임 소리는 켜 뒀어요.","상황 · 게임 · 게임 채팅"],
 ["The text becomes blurry when I lower the render resolution.","렌더 해상도를 낮추면 글자가 흐릿해져요.","상황 · 게임 · 장비·설정"],
-["Could you show me how to reset the key bindings without changing my graphics settings?","그래픽 설정을 변경하지 않고 키 지정만 초기화하는 방법을 보여주시겠어요?","상황 · 게임 · 장비·설정"]
+["Could you show me how to reset the key bindings without changing my graphics settings?","그래픽 설정을 변경하지 않고 키 지정만 초기화하는 방법을 보여주시겠어요?","상황 · 게임 · 장비·설정"],
+["The ribbon fluttered.","리본이 펄럭였어요.","생활영어"],
+["My eyelids drooped.","눈꺼풀이 처졌어요.","생활영어"],
+["The zipper broke.","지퍼가 고장 났어요.","생활영어"],
+["The bell chimed.","종이 울렸어요.","생활영어"],
+["The bread crumbled.","빵이 부스러졌어요.","생활영어"],
+["The wheels spun.","바퀴가 돌았어요.","생활영어"],
+["My voice cracked.","제 목소리가 갈라졌어요.","생활영어"],
+["The tile feels cold.","타일이 차갑게 느껴져요.","생활영어"]
 ]);
