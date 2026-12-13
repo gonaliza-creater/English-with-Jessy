@@ -1137,7 +1137,7 @@ window.travelLessons = window.travelLessons.concat([["I walk.","저는 걸어요
 ["He plugged the leak.","그가 새는 곳을 막았어요.","생활영어"],
 ["I ironed my shirt.","셔츠를 다림질했어요.","생활영어"],
 ["I sorted the socks.","양말을 분류했어요.","생활영어"],
-["We plucked the weeds.","우리가 잡초를 뽑았어요.","생활영어"],
+["We pulled the weeds.","우리가 잡초를 뽑았어요.","생활영어"],
 ["I scrubbed the sink.","싱크대를 박박 닦았어요.","생활영어"],
 ["I squeezed the lime.","라임을 짰어요.","생활영어"],
 ["She polished the mirror.","그녀가 거울을 닦아 광을 냈어요.","생활영어"],
