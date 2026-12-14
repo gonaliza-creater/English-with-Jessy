@@ -1800,7 +1800,7 @@ window.travelLessons = window.travelLessons.concat([
 ["We included a lead-time buffer because the supplier is moving facilities.","공급업체가 시설을 이전 중이어서 납기 여유 기간을 반영했습니다.","비즈니스 · 구매·조달"],
 ["The lead-time buffer gives us time to inspect the first shipment.","납기 여유 기간 덕분에 첫 선적분을 검사할 시간이 생깁니다.","비즈니스 · 구매·조달"],
 ["Electricity consumption is the main cost driver for this process.","전력 소비가 이 공정의 주요 원가 동인입니다.","비즈니스 · 원가관리"],
-["To be more specific, labor hours are not the only cost driver here.","더 구체적으로 말씀드리면 여기서 인건비는 노동 시간만으로 결정되지 않는다는 것이 아니라, 노동 시간이 유일한 원가 동인은 아닙니다.","비즈니스 · 원가관리"],
+["To be more specific, labor hours are not the only cost driver here.","더 구체적으로 말씀드리면, 여기서 노동 시간이 유일한 원가 발생 요인은 아닙니다.","비즈니스 · 원가관리"],
 ["Could we assign an action owner before discussing the next issue?","다음 사안을 논의하기 전에 후속 조치 담당자를 지정할 수 있을까요?","비즈니스 · 회의·미팅"],
 ["Every action owner received a copy of the meeting notes.","후속 조치 담당자 모두에게 회의록 사본을 전달했습니다.","비즈니스 · 회의·미팅"],
 ["The price adjustment clause applies to changes in raw material costs.","가격 조정 조항은 원자재 비용 변동에 적용됩니다.","비즈니스 · 단가협상"],
