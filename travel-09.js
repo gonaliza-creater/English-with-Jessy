@@ -1083,5 +1083,1050 @@ window.travelLessons = window.travelLessons.concat([
     "The quoted rate is subject to a fuel surcharge.",
     "제시된 요금에는 유류할증료가 추가될 수 있습니다.",
     "비즈니스 · 계약"
+  ],
+  [
+    "I don't mind waiting in the lobby until housekeeping finishes.",
+    "객실 청소가 끝날 때까지 로비에서 기다려도 괜찮아요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I don't mind a smaller room if it's away from the elevator.",
+    "엘리베이터에서 떨어져 있다면 방이 더 작아도 괜찮아요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I don't mind taking the stairs, but my suitcase is heavy.",
+    "계단을 이용해도 괜찮지만 제 여행 가방이 무거워요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I don't mind sharing a bathroom for one night.",
+    "하룻밤 정도는 욕실을 공동으로 사용해도 괜찮아요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I don't mind paying the deposit by card.",
+    "보증금을 카드로 결제해도 괜찮아요.",
+    "여행 · 호텔"
+  ],
+  [
+    "I used to put off applying for jobs because I feared rejection.",
+    "거절이 두려워 취업 지원을 미루곤 했어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I used to measure success by how much money I made.",
+    "예전에는 돈을 얼마나 버는지로 성공을 판단했어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I used to give up whenever progress slowed down.",
+    "예전에는 발전이 더뎌질 때마다 포기하곤 했어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I used to avoid speaking English in front of other people.",
+    "예전에는 다른 사람들 앞에서 영어로 말하는 것을 피했어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I used to think retirement was too far away to plan for.",
+    "예전에는 은퇴가 너무 먼 미래라 계획할 필요가 없다고 생각했어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "How about giving the maintenance team the first ten minutes?",
+    "정비팀에 첫 10분을 배정하면 어때요?",
+    "비즈니스 · 회의·미팅"
+  ],
+  [
+    "How about a separate meeting for the unresolved warranty claims?",
+    "해결되지 않은 보증 청구 건을 별도 회의에서 다루면 어때요?",
+    "비즈니스 · 회의·미팅"
+  ],
+  [
+    "How about circulating a one-page summary before we vote?",
+    "표결 전에 한 페이지짜리 요약본을 돌리면 어때요?",
+    "비즈니스 · 회의·미팅"
+  ],
+  [
+    "How about letting the new hire observe the negotiations?",
+    "신입 직원이 협상을 참관하게 하면 어때요?",
+    "비즈니스 · 회의·미팅"
+  ],
+  [
+    "How about moving the budget discussion to the end of the agenda?",
+    "예산 논의를 안건의 맨 마지막으로 옮기면 어때요?",
+    "비즈니스 · 회의·미팅"
+  ],
+  [
+    "I'm afraid this platform is closed for repairs.",
+    "죄송하지만 이 승강장은 보수 공사로 폐쇄됐어요.",
+    "여행 · 기차"
+  ],
+  [
+    "I'm afraid your pass doesn't cover the overnight service.",
+    "죄송하지만 고객님의 패스로는 야간 열차를 이용할 수 없어요.",
+    "여행 · 기차"
+  ],
+  [
+    "I'm afraid the ticket counter has already closed for the day.",
+    "죄송하지만 매표소는 오늘 영업을 이미 마쳤어요.",
+    "여행 · 기차"
+  ],
+  [
+    "I'm afraid there are no adjoining seats left in this car.",
+    "죄송하지만 이 객차에는 나란히 앉을 좌석이 남아 있지 않아요.",
+    "여행 · 기차"
+  ],
+  [
+    "I'm afraid the refund has to go back to the original payment method.",
+    "죄송하지만 환불은 최초 결제 수단으로 처리해야 합니다.",
+    "여행 · 기차"
+  ],
+  [
+    "What about the equipment we already paid a deposit on?",
+    "이미 계약금을 낸 장비는 어떻게 되나요?",
+    "비즈니스 · 계약"
+  ],
+  [
+    "What about extending the inspection period by one week?",
+    "검사 기간을 일주일 연장하는 것은 어떨까요?",
+    "비즈니스 · 계약"
+  ],
+  [
+    "What about the documents we have to return after termination?",
+    "계약 종료 후 반환해야 하는 서류는 어떻게 되나요?",
+    "비즈니스 · 계약"
+  ],
+  [
+    "What about including a grace period for late payments?",
+    "연체 시 유예 기간을 포함하면 어떨까요?",
+    "비즈니스 · 계약"
+  ],
+  [
+    "What about the cost of removing the leased machinery?",
+    "임차 장비를 철거하는 비용은 어떻게 하나요?",
+    "비즈니스 · 계약"
+  ],
+  [
+    "Have you ever turned around because the trail became icy?",
+    "등산로가 얼어서 되돌아온 적이 있나요?",
+    "상황 · 운동 · 등산"
+  ],
+  [
+    "Have you ever camped above the tree line?",
+    "수목 한계선 위에서 야영해 본 적 있나요?",
+    "상황 · 운동 · 등산"
+  ],
+  [
+    "Have you ever lost your bearings in thick fog?",
+    "짙은 안개 속에서 방향을 잃은 적 있나요?",
+    "상황 · 운동 · 등산"
+  ],
+  [
+    "Have you ever hiked with trekking poles on a steep descent?",
+    "가파른 내리막에서 등산 스틱을 사용해 본 적 있나요?",
+    "상황 · 운동 · 등산"
+  ],
+  [
+    "Have you ever taken a shuttle back to the trailhead?",
+    "셔틀버스를 타고 등산로 입구로 돌아온 적 있나요?",
+    "상황 · 운동 · 등산"
+  ],
+  [
+    "I have to pick up my access badge before my first shift.",
+    "첫 근무 전에 출입증을 수령해야 해요.",
+    "비즈니스 · 출근·퇴근"
+  ],
+  [
+    "I have to log my hours before the payroll cutoff.",
+    "급여 마감 전에 근무 시간을 기록해야 해요.",
+    "비즈니스 · 출근·퇴근"
+  ],
+  [
+    "I have to meet the incoming supervisor for a handover.",
+    "인수인계를 위해 다음 근무조 책임자를 만나야 해요.",
+    "비즈니스 · 출근·퇴근"
+  ],
+  [
+    "I have to wait until the replacement driver arrives.",
+    "교대 운전자가 도착할 때까지 기다려야 해요.",
+    "비즈니스 · 출근·퇴근"
+  ],
+  [
+    "I have to return the company vehicle before clocking out.",
+    "퇴근 기록을 찍기 전에 회사 차량을 반납해야 해요.",
+    "비즈니스 · 출근·퇴근"
+  ],
+  [
+    "I would argue that reducing returns matters more than increasing order volume.",
+    "주문량을 늘리는 것보다 반품을 줄이는 것이 더 중요하다고 봅니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "I would argue that a predictable lead time is a competitive advantage.",
+    "예측 가능한 납기가 경쟁 우위라고 봅니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "I would argue that the pilot needs a clear exit criterion.",
+    "시범 사업에는 명확한 종료 기준이 필요하다고 봅니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "I would argue that recurring revenue deserves a separate forecast.",
+    "반복 매출은 별도로 예측할 필요가 있다고 봅니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "I would argue that customer retention should be measured by cohort.",
+    "고객 유지율은 집단별로 측정해야 한다고 봅니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "How soon can you confirm the revised packaging dimensions?",
+    "수정된 포장 규격을 얼마나 빨리 확인해 주실 수 있나요?",
+    "비즈니스 · 구매"
+  ],
+  [
+    "How soon will the substitute material be available for testing?",
+    "대체 소재는 언제쯤 시험에 사용할 수 있나요?",
+    "비즈니스 · 구매"
+  ],
+  [
+    "How soon do you need the signed order acknowledgment?",
+    "서명된 주문 확인서가 언제까지 필요하신가요?",
+    "비즈니스 · 구매"
+  ],
+  [
+    "How soon can the supplier issue a credit for the shortage?",
+    "공급업체가 부족 수량에 대한 대금 차감 전표를 얼마나 빨리 발행할 수 있나요?",
+    "비즈니스 · 구매"
+  ],
+  [
+    "How soon should we book the incoming inspection?",
+    "입고 검사는 얼마나 빨리 예약해야 하나요?",
+    "비즈니스 · 구매"
+  ],
+  [
+    "I didn't realize the controller was paired with my tablet.",
+    "컨트롤러가 제 태블릿과 연결되어 있는 줄 몰랐어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I didn't realize the update had reset my accessibility settings.",
+    "업데이트로 접근성 설정이 초기화된 줄 몰랐어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I didn't realize the capture software was recording my microphone.",
+    "캡처 프로그램이 제 마이크 음성을 녹음 중인 줄 몰랐어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I didn't realize the game was running on the integrated graphics chip.",
+    "게임이 내장 그래픽 칩으로 실행되고 있는 줄 몰랐어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "I didn't realize the download was paused in the background.",
+    "백그라운드에서 다운로드가 일시 중지된 줄 몰랐어요.",
+    "상황 · 게임 · 장비·설정"
+  ],
+  [
+    "Is it possible to receive the results in a password-protected file?",
+    "검사 결과를 암호가 설정된 파일로 받을 수 있나요?",
+    "장소 · 병원 · 건강검진센터"
+  ],
+  [
+    "Is it possible to schedule all the tests on the same morning?",
+    "모든 검사를 같은 날 오전에 예약할 수 있나요?",
+    "장소 · 병원 · 건강검진센터"
+  ],
+  [
+    "Is it possible to have an interpreter present during the consultation?",
+    "상담할 때 통역사가 함께 있어도 되나요?",
+    "장소 · 병원 · 건강검진센터"
+  ],
+  [
+    "Is it possible to correct the date of birth on my registration form?",
+    "등록 서류의 생년월일을 정정할 수 있나요?",
+    "장소 · 병원 · 건강검진센터"
+  ],
+  [
+    "Is it possible to get an itemized receipt for my employer?",
+    "회사에 제출할 항목별 영수증을 받을 수 있나요?",
+    "장소 · 병원 · 건강검진센터"
+  ],
+  [
+    "I feel like starting a small garden of my own.",
+    "나만의 작은 정원을 가꾸고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I feel like exploring a new career before making a final decision.",
+    "최종 결정을 내리기 전에 새로운 직업을 탐색해 보고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I feel like taking a language class just for the fun of it.",
+    "그냥 재미로 어학 수업을 들어 보고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I feel like reconnecting with friends I lost touch with.",
+    "연락이 끊긴 친구들과 다시 연락하고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I feel like making something useful with my own hands.",
+    "제 손으로 쓸모 있는 무언가를 만들어 보고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "That being said, the visual inspection cannot replace a peel test.",
+    "그렇기는 하지만 육안 검사로 박리 시험을 대체할 수는 없습니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "That being said, we haven't tested the adhesive at low temperatures.",
+    "그렇기는 하지만 저온에서 접착제를 시험하지는 않았습니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "That being said, the rejected material must remain segregated.",
+    "그렇기는 하지만 불합격 자재는 계속 분리해 두어야 합니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "That being said, a passing average can hide individual failures.",
+    "그렇기는 하지만 평균값이 합격이어도 개별 불합격이 가려질 수 있습니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "That being said, the customer has requested a different sampling method.",
+    "그렇기는 하지만 고객은 다른 샘플링 방법을 요청했습니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "The reason I keep a journal is that I want to notice small improvements.",
+    "일기를 쓰는 이유는 작은 발전도 알아차리고 싶기 때문이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The reason I save automatically is that I tend to spend what I can see.",
+    "자동 저축을 하는 이유는 눈에 보이는 돈을 쓰는 경향이 있기 때문이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The reason I study at dawn is that nobody interrupts me then.",
+    "새벽에 공부하는 이유는 그때 아무도 방해하지 않기 때문이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The reason I chose a smaller home is that I value free time over extra space.",
+    "작은 집을 택한 이유는 넓은 공간보다 자유 시간을 소중히 여기기 때문이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The reason I volunteer is that I want to feel connected to my community.",
+    "봉사하는 이유는 지역사회와 연결되어 있다는 느낌을 받고 싶기 때문이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "The handover includes the patient's allergies and pending lab results.",
+    "인계 내용에는 환자의 알레르기와 아직 나오지 않은 검사 결과가 포함됩니다.",
+    "직업별 영어 · 의료·보건 · 간호사"
+  ],
+  [
+    "We should hold the handover somewhere private.",
+    "인계는 사생활이 보호되는 장소에서 해야 합니다.",
+    "직업별 영어 · 의료·보건 · 간호사"
+  ],
+  [
+    "A missed handover can leave the next nurse without important context.",
+    "인계가 누락되면 다음 간호사가 중요한 상황을 모를 수 있습니다.",
+    "직업별 영어 · 의료·보건 · 간호사"
+  ],
+  [
+    "Please document the changes before the evening handover.",
+    "저녁 인계 전에 변경 사항을 기록해 주세요.",
+    "직업별 영어 · 의료·보건 · 간호사"
+  ],
+  [
+    "The charge nurse coordinates the handover between units.",
+    "책임 간호사가 병동 간 인계를 조율합니다.",
+    "직업별 영어 · 의료·보건 · 간호사"
+  ],
+  [
+    "The chain of custody must account for every transfer of the evidence.",
+    "증거물의 관리 이력에는 모든 인계가 기록되어야 합니다.",
+    "직업별 영어 · 법률·행정 · 경찰관"
+  ],
+  [
+    "A missing signature creates a gap in the chain of custody.",
+    "서명이 누락되면 증거물 관리 이력에 공백이 생깁니다.",
+    "직업별 영어 · 법률·행정 · 경찰관"
+  ],
+  [
+    "The evidence clerk checks the chain of custody against the intake log.",
+    "증거물 담당자가 관리 이력을 접수 기록과 대조합니다.",
+    "직업별 영어 · 법률·행정 · 경찰관"
+  ],
+  [
+    "The chain of custody identifies who had access to the sealed package.",
+    "증거물 관리 이력을 보면 봉인된 꾸러미에 누가 접근했는지 알 수 있습니다.",
+    "직업별 영어 · 법률·행정 · 경찰관"
+  ],
+  [
+    "We retained a copy of the chain of custody form with the case file.",
+    "사건 기록과 함께 증거물 관리 이력 양식의 사본을 보관했습니다.",
+    "직업별 영어 · 법률·행정 · 경찰관"
+  ],
+  [
+    "The tolerance stack-up explains why the assembled cover sits too high.",
+    "공차 누적 때문에 조립된 덮개가 너무 높게 위치한다는 것을 알 수 있습니다.",
+    "직업별 영어 · 제조·기술 · 품질관리원"
+  ],
+  [
+    "We included the gasket thickness in the tolerance stack-up.",
+    "공차 누적 계산에 개스킷 두께를 포함했습니다.",
+    "직업별 영어 · 제조·기술 · 품질관리원"
+  ],
+  [
+    "A worst-case tolerance stack-up assumes the dimensions reach their extreme limits.",
+    "최악 조건의 공차 누적 분석은 치수가 극한값에 도달한다고 가정합니다.",
+    "직업별 영어 · 제조·기술 · 품질관리원"
+  ],
+  [
+    "The engineer reviewed the tolerance stack-up before approving the drawing.",
+    "엔지니어가 도면 승인 전에 공차 누적 분석을 검토했습니다.",
+    "직업별 영어 · 제조·기술 · 품질관리원"
+  ],
+  [
+    "The tolerance stack-up changed when we switched to a different bearing supplier.",
+    "베어링 공급업체를 바꾸면서 공차 누적 결과가 달라졌습니다.",
+    "직업별 영어 · 제조·기술 · 품질관리원"
+  ],
+  [
+    "The circuit breaker trips whenever the compressor starts.",
+    "압축기가 시동될 때마다 차단기가 작동합니다.",
+    "직업별 영어 · 제조·기술 · 전기기사"
+  ],
+  [
+    "The panel schedule lists the loads served by each circuit breaker.",
+    "분전반 회로표에는 각 차단기가 담당하는 부하가 나와 있습니다.",
+    "직업별 영어 · 제조·기술 · 전기기사"
+  ],
+  [
+    "A qualified electrician should verify the circuit breaker rating against the design.",
+    "자격을 갖춘 전기기사가 차단기 정격을 설계와 대조해 확인해야 합니다.",
+    "직업별 영어 · 제조·기술 · 전기기사"
+  ],
+  [
+    "The maintenance report identifies a damaged circuit breaker handle.",
+    "정비 보고서에는 손상된 차단기 손잡이가 기록되어 있습니다.",
+    "직업별 영어 · 제조·기술 · 전기기사"
+  ],
+  [
+    "The circuit breaker label no longer matches the equipment in the room.",
+    "차단기 라벨이 더 이상 방 안의 설비와 일치하지 않습니다.",
+    "직업별 영어 · 제조·기술 · 전기기사"
+  ],
+  [
+    "The exit ticket is a quick formative assessment, not a final exam.",
+    "수업 종료 과제는 빠른 형성평가이지 기말고사가 아닙니다.",
+    "직업별 영어 · 교육·연구 · 교사"
+  ],
+  [
+    "Formative assessment helps me identify students who need more practice.",
+    "형성평가는 연습이 더 필요한 학생을 파악하는 데 도움이 됩니다.",
+    "직업별 영어 · 교육·연구 · 교사"
+  ],
+  [
+    "I adjusted tomorrow's lesson based on today's formative assessment.",
+    "오늘 형성평가 결과를 바탕으로 내일 수업을 조정했습니다.",
+    "직업별 영어 · 교육·연구 · 교사"
+  ],
+  [
+    "A short conversation can serve as a formative assessment.",
+    "짧은 대화도 형성평가 역할을 할 수 있습니다.",
+    "직업별 영어 · 교육·연구 · 교사"
+  ],
+  [
+    "We use formative assessment to check understanding before introducing a new concept.",
+    "새 개념을 소개하기 전에 이해도를 확인하기 위해 형성평가를 활용합니다.",
+    "직업별 영어 · 교육·연구 · 교사"
+  ],
+  [
+    "A null value in the delivery date column does not mean the order was canceled.",
+    "배송일 열의 널 값은 주문이 취소되었다는 뜻이 아닙니다.",
+    "직업별 영어 · IT·AI · 데이터 분석가"
+  ],
+  [
+    "The average excludes rows with a null value in the price field.",
+    "평균 계산에서는 가격 필드가 널 값인 행을 제외합니다.",
+    "직업별 영어 · IT·AI · 데이터 분석가"
+  ],
+  [
+    "The import log shows which records contain a null value.",
+    "가져오기 로그에는 널 값이 포함된 레코드가 표시됩니다.",
+    "직업별 영어 · IT·AI · 데이터 분석가"
+  ],
+  [
+    "We need to distinguish a null value from a legitimate zero balance.",
+    "널 값과 실제 잔액이 0인 경우를 구분해야 합니다.",
+    "직업별 영어 · IT·AI · 데이터 분석가"
+  ],
+  [
+    "Replacing every null value with zero would distort this report.",
+    "모든 널 값을 0으로 바꾸면 이 보고서가 왜곡됩니다.",
+    "직업별 영어 · IT·AI · 데이터 분석가"
+  ],
+  [
+    "A shallow depth of field separates the portrait from the busy background.",
+    "얕은 피사계 심도는 인물 사진을 복잡한 배경과 분리해 줍니다.",
+    "직업별 영어 · 문화·예술 · 사진작가"
+  ],
+  [
+    "The product shot needs enough depth of field to keep the label readable.",
+    "제품 사진에는 라벨을 읽을 수 있을 정도의 피사계 심도가 필요합니다.",
+    "직업별 영어 · 문화·예술 · 사진작가"
+  ],
+  [
+    "We checked the depth of field before arranging the group portrait.",
+    "단체 사진의 배치를 정하기 전에 피사계 심도를 확인했습니다.",
+    "직업별 영어 · 문화·예술 · 사진작가"
+  ],
+  [
+    "The close-up has less depth of field than the wide shot.",
+    "클로즈업 사진은 와이드 샷보다 피사계 심도가 얕습니다.",
+    "직업별 영어 · 문화·예술 · 사진작가"
+  ],
+  [
+    "The client requested more depth of field so the surrounding details would remain visible.",
+    "고객은 주변 세부 사항이 보이도록 더 깊은 피사계 심도를 요청했습니다.",
+    "직업별 영어 · 문화·예술 · 사진작가"
+  ],
+  [
+    "The new layout makes stock rotation easier for the night crew.",
+    "새 배치는 야간조의 재고 순환 관리를 더 쉽게 해 줍니다.",
+    "직업별 영어 · 운송·물류 · 창고관리원"
+  ],
+  [
+    "Poor stock rotation can leave older cartons behind newly delivered ones.",
+    "재고 순환이 잘못되면 먼저 들어온 상자가 새 상자 뒤에 남을 수 있습니다.",
+    "직업별 영어 · 운송·물류 · 창고관리원"
+  ],
+  [
+    "Our stock rotation procedure accounts for expiration dates.",
+    "우리의 재고 순환 절차는 유통기한을 고려합니다.",
+    "직업별 영어 · 운송·물류 · 창고관리원"
+  ],
+  [
+    "The audit found inconsistent stock rotation across the two aisles.",
+    "감사 결과 두 통로에서 재고 순환 방식이 일관되지 않은 것으로 확인됐습니다.",
+    "직업별 영어 · 운송·물류 · 창고관리원"
+  ],
+  [
+    "Clear receipt dates help the team maintain proper stock rotation.",
+    "입고일을 명확히 표시하면 팀이 올바른 재고 순환을 유지하는 데 도움이 됩니다.",
+    "직업별 영어 · 운송·물류 · 창고관리원"
+  ],
+  [
+    "Pick over the lentils before rinsing them.",
+    "렌틸콩을 헹구기 전에 이물질이 없는지 골라내세요.",
+    "상황 · 요리 · 식재료"
+  ],
+  [
+    "I picked over the blueberries and discarded the moldy ones.",
+    "블루베리를 하나씩 살펴보고 곰팡이가 핀 것은 버렸어요.",
+    "상황 · 요리 · 식재료"
+  ],
+  [
+    "The beans need to be picked over for tiny stones.",
+    "콩에 작은 돌이 섞였는지 골라내야 해요.",
+    "상황 · 요리 · 식재료"
+  ],
+  [
+    "She picked over the herbs before adding them to the salad.",
+    "그녀는 허브를 샐러드에 넣기 전에 상한 것이 없는지 살펴봤어요.",
+    "상황 · 요리 · 식재료"
+  ],
+  [
+    "We picked over the dried mushrooms and removed the damaged pieces.",
+    "말린 버섯을 하나씩 살펴 손상된 조각을 제거했어요.",
+    "상황 · 요리 · 식재료"
+  ],
+  [
+    "Let the pastry rest before rolling it out again.",
+    "페이스트리 반죽을 다시 밀기 전에 잠시 휴지시키세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "The dough rested overnight in the refrigerator.",
+    "반죽을 냉장고에서 하룻밤 휴지시켰어요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "A short rest helps the dough become easier to shape.",
+    "잠깐 휴지시키면 반죽 모양을 잡기가 쉬워져요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "The recipe calls for a ten-minute rest between folds.",
+    "레시피에서는 반죽을 접는 과정 사이에 10분간 휴지시키라고 합니다.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Cover the dough while it rests so the surface doesn't dry out.",
+    "표면이 마르지 않게 반죽을 휴지시키는 동안 덮어 두세요.",
+    "상황 · 요리 · 베이킹"
+  ],
+  [
+    "Add lemon juice to taste just before serving.",
+    "내기 직전에 입맛에 맞게 레몬즙을 넣으세요.",
+    "상황 · 요리 · 레시피"
+  ],
+  [
+    "The recipe says to season the broth to taste.",
+    "레시피에는 입맛에 맞게 육수의 간을 하라고 되어 있어요.",
+    "상황 · 요리 · 레시피"
+  ],
+  [
+    "We can adjust the heat to taste with a little chili paste.",
+    "고추장을 조금씩 넣어 입맛에 맞게 매운맛을 조절할 수 있어요.",
+    "상황 · 요리 · 레시피"
+  ],
+  [
+    "Sweeten the dressing to taste after blending the ingredients.",
+    "재료를 섞은 뒤 입맛에 맞게 드레싱의 단맛을 조절하세요.",
+    "상황 · 요리 · 레시피"
+  ],
+  [
+    "I prefer to add vinegar to taste instead of measuring a fixed amount.",
+    "정해진 양을 계량하기보다 입맛에 맞게 식초를 넣는 편이에요.",
+    "상황 · 요리 · 레시피"
+  ],
+  [
+    "The warm-up focuses on comfortable range of motion rather than depth.",
+    "준비 운동은 깊게 움직이기보다 편안한 가동 범위에 집중합니다.",
+    "상황 · 운동 · 스트레칭"
+  ],
+  [
+    "A physical therapist can help assess your range of motion.",
+    "물리치료사가 가동 범위를 평가하는 데 도움을 줄 수 있어요.",
+    "상황 · 운동 · 스트레칭"
+  ],
+  [
+    "The coach asked me to reduce the range of motion when discomfort started.",
+    "불편감이 시작되자 코치가 가동 범위를 줄이라고 했어요.",
+    "상황 · 운동 · 스트레칭"
+  ],
+  [
+    "I track my range of motion instead of comparing myself with the other participants.",
+    "다른 참가자와 비교하기보다 제 가동 범위를 기록해요.",
+    "상황 · 운동 · 스트레칭"
+  ],
+  [
+    "My lap splits got slower toward the end of the session.",
+    "운동 후반으로 갈수록 랩 구간 기록이 느려졌어요.",
+    "상황 · 운동 · 수영"
+  ],
+  [
+    "The coach recorded each lap split on a stopwatch.",
+    "코치가 초시계로 각 랩 기록을 측정했어요.",
+    "상황 · 운동 · 수영"
+  ],
+  [
+    "I compared my lap splits to see whether my pace was consistent.",
+    "페이스가 일정했는지 확인하려고 각 랩 기록을 비교했어요.",
+    "상황 · 운동 · 수영"
+  ],
+  [
+    "The watch displays the most recent lap split when I touch the wall.",
+    "벽에 손을 대면 시계에 가장 최근 랩 기록이 표시돼요.",
+    "상황 · 운동 · 수영"
+  ],
+  [
+    "We reviewed the lap splits after the relay practice.",
+    "계영 연습을 마친 뒤 각 랩 기록을 검토했어요.",
+    "상황 · 운동 · 수영"
+  ],
+  [
+    "We walked for a few minutes to cool down after the cycling class.",
+    "사이클 수업 후 몸을 진정시키려고 몇 분간 걸었어요.",
+    "상황 · 운동 · 유산소"
+  ],
+  [
+    "I like to cool down outdoors when the weather is mild.",
+    "날씨가 온화할 때는 밖에서 마무리 운동을 하는 편이에요.",
+    "상황 · 운동 · 유산소"
+  ],
+  [
+    "The instructor reminded everyone to cool down before leaving the studio.",
+    "강사가 스튜디오를 떠나기 전에 마무리 운동을 하라고 모두에게 상기시켰어요.",
+    "상황 · 운동 · 유산소"
+  ],
+  [
+    "I slowed the treadmill to an easy pace to cool down.",
+    "마무리 운동을 하려고 러닝머신 속도를 편한 걸음 속도로 낮췄어요.",
+    "상황 · 운동 · 유산소"
+  ],
+  [
+    "We used the last song to cool down rather than increase the intensity.",
+    "마지막 곡에서는 강도를 높이는 대신 마무리 운동을 했어요.",
+    "상황 · 운동 · 유산소"
+  ],
+  [
+    "I keep a separate save slot before choosing a new story path.",
+    "새로운 이야기 경로를 선택하기 전에 별도 저장 슬롯을 남겨 둬요.",
+    "상황 · 게임 · RPG"
+  ],
+  [
+    "The oldest save slot contains my original character.",
+    "가장 오래된 저장 슬롯에는 제 최초 캐릭터가 들어 있어요.",
+    "상황 · 게임 · RPG"
+  ],
+  [
+    "Check which save slot is selected before overwriting your progress.",
+    "진행 상태를 덮어쓰기 전에 어떤 저장 슬롯이 선택되었는지 확인하세요.",
+    "상황 · 게임 · RPG"
+  ],
+  [
+    "The game reserves one save slot for automatic saves.",
+    "이 게임은 자동 저장용으로 슬롯 하나를 따로 둬요.",
+    "상황 · 게임 · RPG"
+  ],
+  [
+    "I renamed the save slot so I could recognize that playthrough.",
+    "그 플레이 회차를 알아볼 수 있도록 저장 슬롯 이름을 바꿨어요.",
+    "상황 · 게임 · RPG"
+  ],
+  [
+    "The party chat remains active while we switch games.",
+    "게임을 바꾸는 동안에도 파티 채팅이 유지돼요.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "I can hear the party chat but not the game audio.",
+    "파티 채팅 소리는 들리는데 게임 소리는 들리지 않아요.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "Let's use party chat so we don't interrupt the other players.",
+    "다른 플레이어들에게 방해되지 않도록 파티 채팅을 사용하자.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "The party chat invitation expired before I joined.",
+    "제가 참가하기 전에 파티 채팅 초대가 만료됐어요.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "We moved the discussion out of the public channel and into party chat.",
+    "공개 채널에서 파티 채팅으로 대화를 옮겼어요.",
+    "상황 · 게임 · 협동"
+  ],
+  [
+    "The input mapping changed when I switched controller profiles.",
+    "컨트롤러 프로필을 바꾸자 입력 매핑이 달라졌어요.",
+    "상황 · 게임 · 콘솔"
+  ],
+  [
+    "The accessibility menu lets me customize the input mapping.",
+    "접근성 메뉴에서 입력 매핑을 맞춤 설정할 수 있어요.",
+    "상황 · 게임 · 콘솔"
+  ],
+  [
+    "I saved a backup of my input mapping before installing the patch.",
+    "패치를 설치하기 전에 입력 매핑을 백업했어요.",
+    "상황 · 게임 · 콘솔"
+  ],
+  [
+    "The default input mapping is awkward for my left hand.",
+    "기본 입력 매핑은 제 왼손으로 사용하기 불편해요.",
+    "상황 · 게임 · 콘솔"
+  ],
+  [
+    "The input mapping for the menu differs from the one used during gameplay.",
+    "메뉴의 입력 매핑은 실제 플레이 중 사용하는 매핑과 달라요.",
+    "상황 · 게임 · 콘솔"
+  ],
+  [
+    "The seam became visible after the film cooled.",
+    "필름이 식은 뒤 이음매가 눈에 보이게 됐습니다.",
+    "비즈니스 · 생산"
+  ],
+  [
+    "We mark the seam location so the next process can identify it.",
+    "다음 공정에서 알아볼 수 있도록 이음매 위치를 표시합니다.",
+    "비즈니스 · 생산"
+  ],
+  [
+    "The inspector found a wrinkle beside the seam.",
+    "검사원이 이음매 옆에서 주름을 발견했습니다.",
+    "비즈니스 · 생산"
+  ],
+  [
+    "The customer requested a sample without a seam in the usable area.",
+    "고객은 사용 가능 영역에 이음매가 없는 샘플을 요청했습니다.",
+    "비즈니스 · 생산"
+  ],
+  [
+    "The seam alignment shifted when the roll was rewound.",
+    "롤을 되감는 과정에서 이음매 정렬이 틀어졌습니다.",
+    "비즈니스 · 생산"
+  ],
+  [
+    "The release liner tears before the adhesive separates cleanly.",
+    "점착제가 깔끔하게 분리되기 전에 이형지가 찢어집니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "We received a complaint about dust trapped beneath the release liner.",
+    "이형지 아래에 먼지가 끼었다는 불만을 접수했습니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "The release liner has a different surface finish on each side.",
+    "이형지의 양면 표면 마감이 서로 다릅니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "The customer needs the release liner to stay flat after cutting.",
+    "고객은 절단 후에도 이형지가 평평하게 유지되기를 원합니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "The inspection sheet records whether the release liner shows any creases.",
+    "검사표에 이형지의 주름 발생 여부를 기록합니다.",
+    "비즈니스 · 품질"
+  ],
+  [
+    "The buyer approved a partial shipment to avoid a production stoppage.",
+    "구매자가 생산 중단을 피하기 위해 분할 선적을 승인했습니다.",
+    "비즈니스 · 무역"
+  ],
+  [
+    "A partial shipment would require a revised packing list.",
+    "분할 선적을 하려면 수정된 포장명세서가 필요합니다.",
+    "비즈니스 · 무역"
+  ],
+  [
+    "The contract allows a partial shipment with prior written consent.",
+    "계약에서는 사전 서면 동의가 있으면 분할 선적을 허용합니다.",
+    "비즈니스 · 무역"
+  ],
+  [
+    "We received the invoice for the first partial shipment yesterday.",
+    "어제 첫 번째 분할 선적분의 송장을 받았습니다.",
+    "비즈니스 · 무역"
+  ],
+  [
+    "The supplier explained why a partial shipment was the only available option.",
+    "공급업체가 분할 선적만 가능한 이유를 설명했습니다.",
+    "비즈니스 · 무역"
+  ],
+  [
+    "The receptionist needs the referral before booking the specialist visit.",
+    "접수 담당자는 전문의 진료를 예약하기 전에 의뢰서가 필요합니다.",
+    "장소 · 병원 · 내과"
+  ],
+  [
+    "My referral lists a different hospital from the one I selected.",
+    "제 진료 의뢰서에는 제가 선택한 병원과 다른 병원이 적혀 있어요.",
+    "장소 · 병원 · 내과"
+  ],
+  [
+    "The referral was sent electronically this morning.",
+    "진료 의뢰서가 오늘 아침 전자 방식으로 전송됐어요.",
+    "장소 · 병원 · 내과"
+  ],
+  [
+    "Can the clinic update the referral with my latest test results?",
+    "의원에서 최근 검사 결과를 반영해 진료 의뢰서를 수정할 수 있나요?",
+    "장소 · 병원 · 내과"
+  ],
+  [
+    "The specialist reviewed the referral before asking about my symptoms.",
+    "전문의가 증상을 묻기 전에 진료 의뢰서를 검토했어요.",
+    "장소 · 병원 · 내과"
+  ],
+  [
+    "The follow-up appointment will focus on how my daily activities have changed.",
+    "재진에서는 일상 활동이 어떻게 달라졌는지를 중점적으로 살펴볼 예정이에요.",
+    "장소 · 병원 · 재활의학과"
+  ],
+  [
+    "I received a reminder about my follow-up by text.",
+    "문자로 재진 안내를 받았어요.",
+    "장소 · 병원 · 재활의학과"
+  ],
+  [
+    "The therapist included my home exercise log in the follow-up notes.",
+    "치료사가 집에서 한 운동 기록을 후속 진료 기록에 포함했어요.",
+    "장소 · 병원 · 재활의학과"
+  ],
+  [
+    "The clinic offers a video follow-up for patients who live far away.",
+    "병원은 멀리 사는 환자에게 영상 재진을 제공합니다.",
+    "장소 · 병원 · 재활의학과"
+  ],
+  [
+    "I brought a list of questions to the follow-up visit.",
+    "재진 때 질문 목록을 가져갔어요.",
+    "장소 · 병원 · 재활의학과"
+  ],
+  [
+    "The layover is long enough for us to get a proper meal.",
+    "환승 대기 시간이 충분해서 제대로 식사할 수 있어요.",
+    "여행 · 환승 및 지연"
+  ],
+  [
+    "Our layover was extended after the connecting flight was delayed.",
+    "연결편이 지연되어 환승 대기 시간이 길어졌어요.",
+    "여행 · 환승 및 지연"
+  ],
+  [
+    "The airline provided a hotel voucher for the overnight layover.",
+    "항공사가 밤을 보내야 하는 환승 대기에 호텔 이용권을 제공했어요.",
+    "여행 · 환승 및 지연"
+  ],
+  [
+    "The layover involves changing terminals rather than airports.",
+    "이번 환승에서는 공항을 바꾸는 게 아니라 터미널을 이동해야 해요.",
+    "여행 · 환승 및 지연"
+  ],
+  [
+    "I kept my charger in my carry-on for the layover.",
+    "환승 대기 중 쓰려고 충전기를 기내 수하물에 넣었어요.",
+    "여행 · 환승 및 지연"
+  ],
+  [
+    "The fare adjustment machine is next to the exit gate.",
+    "요금 정산기는 출구 개찰구 옆에 있어요.",
+    "여행 · 대중교통"
+  ],
+  [
+    "The agent processed a fare adjustment after I changed my destination.",
+    "목적지를 바꾸자 직원이 요금 차액을 정산해 줬어요.",
+    "여행 · 대중교통"
+  ],
+  [
+    "I received a fare adjustment because the bus route was shortened.",
+    "버스 노선이 단축되어 요금 조정을 받았어요.",
+    "여행 · 대중교통"
+  ],
+  [
+    "The receipt shows the original charge and the fare adjustment separately.",
+    "영수증에 최초 요금과 조정 금액이 따로 표시돼요.",
+    "여행 · 대중교통"
+  ],
+  [
+    "The transit office can explain why the fare adjustment appears on your account.",
+    "교통 운영 사무소에서 계정에 요금 조정 내역이 표시된 이유를 설명해 줄 수 있어요.",
+    "여행 · 대중교통"
+  ],
+  [
+    "I plan to build up enough savings to take a year off someday.",
+    "언젠가 1년 정도 쉬어도 될 만큼 저축을 쌓을 계획이에요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I want to build up my confidence before speaking at a conference.",
+    "회의에서 발표하기 전에 자신감을 키우고 싶어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I'm slowly building up a network of people in my new field.",
+    "새로운 분야에서 조금씩 인맥을 쌓고 있어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "I'd like to build up a collection of tools that will last for years.",
+    "오랫동안 사용할 수 있는 공구를 하나씩 모으고 싶어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "We hope to build up enough experience to run our own shop.",
+    "우리 가게를 운영할 만큼 경험을 쌓고 싶어요.",
+    "감정 · 인생 목표"
+  ],
+  [
+    "One day I hope to look back on this difficult year with pride.",
+    "언젠가 이 힘든 한 해를 자랑스럽게 돌아보고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I want to look back on my thirties without regretting the chances I missed.",
+    "놓친 기회를 후회하지 않고 30대를 돌아보고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "When I look back on my first attempts at English, I can see how far I've come.",
+    "처음 영어에 도전했던 때를 돌아보면 얼마나 발전했는지 알 수 있어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I'd love to look back on our family trips through a photo album.",
+    "사진첩을 통해 가족 여행을 회상하고 싶어요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I hope my children will look back on their childhood with warmth.",
+    "아이들이 어린 시절을 따뜻한 마음으로 돌아보기를 바라요.",
+    "감정 · 꿈과 소망"
+  ],
+  [
+    "I want to make room for creative work in my weekly routine.",
+    "일주일 일정에 창작 활동을 할 시간을 마련하고 싶어요.",
+    "감정 · 희망"
+  ],
+  [
+    "Leaving that job helped me make room for a healthier routine.",
+    "그 일을 그만두면서 더 건강한 생활 습관을 위한 여유가 생겼어요.",
+    "감정 · 희망"
+  ],
+  [
+    "We are trying to make room for both ambition and family time.",
+    "성취에 대한 열망과 가족과 보내는 시간을 모두 확보하려고 해요.",
+    "감정 · 희망"
+  ],
+  [
+    "I hope to make room for new friendships in this city.",
+    "이 도시에서 새로운 친구를 사귈 여유를 만들고 싶어요.",
+    "감정 · 희망"
+  ],
+  [
+    "I need to make room for rest without feeling guilty about it.",
+    "죄책감 없이 쉴 시간을 마련해야 해요.",
+    "감정 · 희망"
+  ],
+  [
+    "We need to take stock of our remaining commitments before accepting new orders.",
+    "새 주문을 받기 전에 남은 약속 사항을 점검해야 합니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "The quarterly review gives us a chance to take stock of staffing needs.",
+    "분기 검토를 통해 인력 수요를 점검할 수 있습니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "Management took stock of the risks associated with the proposed expansion.",
+    "경영진이 제안된 확장과 관련한 위험을 평가했습니다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "Let's take stock of the customer feedback before redesigning the service.",
+    "서비스를 재설계하기 전에 고객 의견을 점검합시다.",
+    "비즈니스 · 경영전략"
+  ],
+  [
+    "The team took stock of its progress after the trial period.",
+    "팀은 시험 기간 이후 진행 상황을 점검했습니다.",
+    "비즈니스 · 경영전략"
   ]
 ]);
