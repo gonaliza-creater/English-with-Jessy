@@ -2212,12 +2212,12 @@ window.travelLessons = window.travelLessons.concat([
   [
     "I'm afraid we can't honor the discount after the offer expires.",
     "죄송하지만 할인 행사가 끝나면 할인 혜택을 적용해 드릴 수 없어요.",
-    "비즈니스 · 고객응대"
+    "비즈니스 · 고객관리"
   ],
   [
     "I'm afraid the last ferry has already left the dock.",
     "안타깝지만 마지막 여객선이 이미 부두를 떠났어요.",
-    "여행 · 선박"
+    "여행 · 선박여행(크루즈·여객선)"
   ],
   [
     "I'm afraid your prescription needs to be renewed first.",
@@ -2247,7 +2247,7 @@ window.travelLessons = window.travelLessons.concat([
   [
     "What about the files that were created while the server was offline?",
     "서버가 오프라인일 때 생성된 파일은 어떻게 되나요?",
-    "비즈니스 · IT"
+    "비즈니스 · IT·AI"
   ],
   [
     "What about the extra food from the tasting session?",
@@ -2317,7 +2317,7 @@ window.travelLessons = window.travelLessons.concat([
   [
     "I'm supposed to meet the guide beside the ticket booth.",
     "매표소 옆에서 가이드를 만나기로 되어 있어요.",
-    "여행 · 관광"
+    "장소 · 관광지"
   ],
   [
     "I'm supposed to send the signed drawing back to the contractor.",
@@ -2342,7 +2342,7 @@ window.travelLessons = window.travelLessons.concat([
   [
     "I was about to merge the changes when the tests failed.",
     "변경 사항을 병합하려던 참에 테스트가 실패했어요.",
-    "비즈니스 · IT"
+    "비즈니스 · IT·AI"
   ],
   [
     "I was about to step onto the bus when my shoe came untied.",
@@ -2392,7 +2392,7 @@ window.travelLessons = window.travelLessons.concat([
   [
     "Is it possible to save a copy without the comments?",
     "댓글을 제외한 사본을 저장할 수 있을까요?",
-    "비즈니스 · IT"
+    "비즈니스 · IT·AI"
   ],
   [
     "Is it possible to use the practice court without joining the club?",
@@ -2447,7 +2447,7 @@ window.travelLessons = window.travelLessons.concat([
   [
     "The last thing I expected was an upgrade at the same price.",
     "같은 가격으로 업그레이드받으리라고는 전혀 예상하지 못했어요.",
-    "여행 · 숙박"
+    "장소 · 호텔"
   ],
   [
     "The last thing I need right now is more stuff to organize.",
@@ -2802,12 +2802,12 @@ window.travelLessons = window.travelLessons.concat([
   [
     "The display shows a different baggage carousel for oversized luggage.",
     "안내판에는 대형 수하물을 찾는 곳이 다른 수하물 컨베이어로 표시되어 있어요.",
-    "여행 · 공항"
+    "장소 · 공항"
   ],
   [
     "We waited beside the baggage carousel until the last suitcase appeared.",
     "마지막 여행 가방이 나올 때까지 수하물 컨베이어 옆에서 기다렸어요.",
-    "여행 · 공항"
+    "장소 · 공항"
   ],
   [
     "A last-minute platform change sent everyone across the footbridge.",
@@ -2832,22 +2832,22 @@ window.travelLessons = window.travelLessons.concat([
   [
     "The rental agreement includes photos of the preexisting damage.",
     "렌터카 계약서에는 기존 손상 사진이 포함되어 있어요.",
-    "여행 · 렌터카"
+    "장소 · 렌터카"
   ],
   [
     "Ask the attendant to document any preexisting damage before you leave.",
     "출발 전에 직원에게 기존 손상이 있다면 기록해 달라고 하세요.",
-    "여행 · 렌터카"
+    "장소 · 렌터카"
   ],
   [
     "A self-guided tour lets us spend more time in the rooms we like.",
     "자율 관람을 하면 마음에 드는 전시실에서 더 오래 머물 수 있어요.",
-    "여행 · 관광"
+    "장소 · 관광지"
   ],
   [
     "The self-guided tour includes an audio track for each exhibit.",
     "자율 관람 프로그램에는 전시물마다 음성 안내가 포함되어 있어요.",
-    "여행 · 관광"
+    "장소 · 관광지"
   ],
   [
     "The shallots become sweet when they soften in the pan.",
@@ -3262,12 +3262,12 @@ window.travelLessons = window.travelLessons.concat([
   [
     "We make a courtesy call the day before the installation.",
     "설치 하루 전에 안내 전화를 드립니다.",
-    "비즈니스 · 고객응대"
+    "비즈니스 · 고객관리"
   ],
   [
     "The courtesy call confirmed that the replacement had arrived safely.",
     "확인 전화를 통해 교체품이 안전하게 도착했음을 확인했습니다.",
-    "비즈니스 · 고객응대"
+    "비즈니스 · 고객관리"
   ],
   [
     "Cross-docking reduces the amount of storage space needed at the hub.",
