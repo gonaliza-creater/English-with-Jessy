@@ -4874,7 +4874,7 @@ window.travelLessons = window.travelLessons.concat([
 ["Check the shelf life before buying that ingredient in bulk.","그 식재료를 대량으로 사기 전에 보존 가능 기간을 확인하세요.","상황 · 요리 · 식재료"],
 ["The label gives a shelf life of six months when unopened.","라벨에는 미개봉 상태에서 보존 가능 기간이 6개월이라고 적혀 있어요.","상황 · 요리 · 식재료"],
 ["Trim off the tough outer leaves before slicing the cabbage.","양배추를 썰기 전에 질긴 겉잎을 잘라내세요.","상황 · 요리 · 손질"],
-["I trim off the excess fat but leave enough for flavor.","지방을 너무 많은 부분만 잘라내고 맛을 낼 정도는 남겨요.","상황 · 요리 · 손질"],
+["I trim off the excess fat but leave enough for flavor.","과도한 지방만 잘라내고 풍미를 낼 정도는 남겨요.","상황 · 요리 · 손질"],
 ["That stem is woody, so trim it off near the base.","그 줄기는 질기니 밑동 가까이에서 잘라내세요.","상황 · 요리 · 손질"],
 ["Can you trim off the bruised section without wasting the rest?","나머지를 낭비하지 않고 멍든 부분만 잘라낼 수 있나요?","상황 · 요리 · 손질"],
 ["Let the broth simmer until the radish becomes tender.","무가 부드러워질 때까지 국물을 약하게 끓이세요.","상황 · 요리 · 한식"],
