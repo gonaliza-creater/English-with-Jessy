@@ -24,8 +24,8 @@ window.jessyGrammarExtra = Object.assign(window.jessyGrammarExtra || {}, {
     "name": "those who",
     "type": "문장 학습 해설",
     "meaning": "those who는 ~하는 사람들을 가리킨다. come to는 여기서 사람에게 찾아오다라는 뜻이다. 인내를 권하는 속담이지 기다리면 모든 일이 반드시 이루어진다는 보장은 아니다. Henry Harford의 Fan(1891)에 동일 표현이 수록되어 있다. https://www.gutenberg.org/files/7827/7827-h/7827-h.htm",
-    "example": "The seedlings finally sprouted after weeks of careful watering.",
-    "translation": "몇 주 동안 정성껏 물을 준 끝에 마침내 모종의 싹이 텄다."
+    "example": "The seeds finally sprouted after weeks of careful watering.",
+    "translation": "몇 주 동안 정성껏 물을 준 끝에 마침내 씨앗에서 싹이 텄다."
   },
   "a creaking door hangs long on its hinges": {
     "name": "creaking / hinge",
@@ -324,7 +324,7 @@ window.jessyGrammarExtra = Object.assign(window.jessyGrammarExtra || {}, {
   "where will you be staying": {
     "name": "will be staying",
     "type": "문장 학습 해설",
-    "meaning": "will be + 동명사 형태는 미래진행형이다. 여기서 예정된 체류 장소를 부드럽게 묻는 역할을 한다.",
+    "meaning": "will be + 현재분사(-ing)는 미래진행형이다. 여기서 예정된 체류 장소를 부드럽게 묻는 역할을 한다.",
     "example": "Where will you be staying during the training program?",
     "translation": "교육 기간 동안 어디에서 머무르실 예정인가요?"
   },
