@@ -13,3 +13,5 @@
 ## Verification
 Production before changes: delivery search 190 results / 50 shown; selecting two updates count and pressing selected play displays first selected sentence; actual audio not verified. No per-card follow-up assessment on production. Screenshot showed controls occupying first screen.
 Local Node test: 40,070 source rows; indexed pattern matching equals original for each row. Timing varies by machine. All existing script assets byte-identical; cache contains new assets. Browser executable unavailable in local test runtime, so visual/speech/installation candidate testing remains open.
+
+Mock-based integration checks: two selected sentences × three rounds, infinite-stop, speech error, recognition result (100 / level 5) and microphone permission denial/button reset passed. Mocks are not real audio or microphone validation.
