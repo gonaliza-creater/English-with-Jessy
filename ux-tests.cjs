@@ -23,7 +23,7 @@ console.log(JSON.stringify(result));console.log('All unit/data/cache manifest ch
  const playback=ux.slice(ux.indexOf('run=async function'),ux.indexOf("$('play').onclick=()=>run"));
  const calls=[], status={textContent:''}, order={value:'en'}, repeat={value:'3'};
  const els={gap:{value:0},r0:{classList:{add(){}}},r1:{classList:{add(){}}}};
- const context={token:0,running:false,data:[['One','하나'],['Two','둘'],['Unselected','제외']],status,order,repeat,run:null,
+ const context={voiceRec:null,token:0,running:false,data:[['One','하나'],['Two','둘'],['Unselected','제외']],status,order,repeat,run:null,
    $:id=>els[id],document:{querySelectorAll:()=>[]},stop(){context.token++;context.running=false;status.textContent='정지'},updateActions(){},startMusic(){},speak:async(t)=>{calls.push(t);return true},setTimeout:f=>f()};
  vm.runInNewContext(playback,context);
  await context.run([0,1],true);

@@ -20,7 +20,7 @@ const repeat=make('select',{id:'j-repeat'});repeat.setAttribute('aria-label','�
 for(const [v,t] of [['1','1회'],['3','3회'],['5','5회'],['0','무한']])repeat.add(new Option(t,v));
 repeat.value=$('loop').checked?'0':'1';loop.hidden=true;settings.append(repeat);repeat.onchange=()=>{$('loop').checked=repeat.value==='0'};
 let activeRec=null, recSerial=0, running=false, pendingSpeech=null;
-function abortReview(){recSerial++;if(activeRec){try{activeRec.abort()}catch{}activeRec=null}document.querySelectorAll('.j-review[aria-pressed=true]').forEach(b=>{b.setAttribute('aria-pressed','false');b.textContent='따라하기'})}
+function abortReview(){recSerial++;if(activeRec){try{activeRec.abort()}catch{}activeRec=null}document.querySelectorAll('.j-review[aria-pressed=true]').forEach(b=>{b.setAttribute('aria-pressed','false');b.textContent='따라하기';const result=b.closest('article')?.querySelector('.j-score');if(result&&!result.hidden)result.textContent='따라하기 취소됨'})}
 const nativeStop=stop;
 stop=function(){abortReview();if(pendingSpeech){pendingSpeech(false);pendingSpeech=null}running=false;nativeStop();stopMusic();updateActions()};
 function updateActions(){actions.hidden=!visibleIds.length&&!running;privacy.hidden=!visibleIds.length;$('play').disabled=!visibleIds.length;$('selected').disabled=!chosen.size;$('stop').disabled=!running}
@@ -31,7 +31,7 @@ speak=function(t,l,k){return new Promise(resolve=>{
  pendingSpeech=finish;const u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=Number($('rate').value)||1;u.onend=()=>finish(true);u.onerror=()=>finish(false);musicSpeaking=true;musicLevel();timer=setTimeout(()=>{speechSynthesis.cancel();finish(false)},Math.max(10000,t.length*400));try{speechSynthesis.speak(u)}catch{finish(false)}
 })};
 run=async function(ids,repeating){
- stop();const k=token;const rows=ids.map(i=>({i,r:data[i]})).filter(x=>x.r);if(!rows.length)return;
+ if(voiceRec){voiceSession++;try{voiceRec.abort()}catch{}voiceReset();stopMusic()}stop();const k=token;const rows=ids.map(i=>({i,r:data[i]})).filter(x=>x.r);if(!rows.length)return;
  running=true;updateActions();startMusic();const rounds=repeating?Number(repeat.value):1;let round=0;
  do{round++;for(const [n,{i,r}] of rows.entries()){
   if(k!==token)return;document.querySelectorAll('.active').forEach(e=>e.classList.remove('active'));$('r'+i)?.classList.add('active');
