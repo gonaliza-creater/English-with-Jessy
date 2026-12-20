@@ -10,7 +10,7 @@ const fs=require('node:fs');
   window.SpeechSynthesisUtterance=class {constructor(t){this.text=t}};
   window.SpeechRecognition=class {start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:'airport'}]],resultIndex:0});this.onend?.()},10)} abort(){this.onend?.()}};
  });
- const page=await context.newPage(),errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ let page=await context.newPage();const errors=[]; page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'load',timeout:120000});
  const tileCount=await page.locator('#tileNav button').count();assert.equal(tileCount,9);
  assert(await page.locator('#studyCard').isVisible());
@@ -34,20 +34,42 @@ const fs=require('node:fs');
  await page.locator('#navHome').click();
  await page.evaluate(()=>navigator.serviceWorker.ready);
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:120000});
- await page.reload({waitUntil:'load'});await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+ await page.reload({waitUntil:'load'});await page.waitForFunction(()=>typeof document.querySelector('#navPersonal')?.onclick==='function');await page.locator('#navPersonal').click();await page.locator('#list article').filter({hasText:'A personal test sentence.'}).waitFor({state:'visible',timeout:15000});
+ const storageSnapshot=()=>page.evaluate(()=>({personal:localStorage.getItem('jessy'),study:localStorage.getItem('jessy-study-v1'),review:localStorage.getItem('jessy-study-history-v1')}));
+ const saved=await storageSnapshot();assert(saved.personal?.includes('A personal test sentence.'));assert(saved.study);
  // Simulate a new PWA shell revision on the same origin after the first worker has activated.
  const oldWorker=fs.readFileSync('sw.js','utf8'),oldHtml=fs.readFileSync('index.html','utf8');
  try{
-  const cacheName=oldWorker.match(/\bconst\s+CACHE\s*=\s*['"]([^'"]+)['"]/)[1];
+  const cacheName=oldWorker.match(/\bconst\s+REVISION\s*=\s*['"]([^'"]+)['"]/)[1];
   const updatedWorker=oldWorker.replace(cacheName,cacheName+'-test');
   assert.notEqual(updatedWorker,oldWorker);
   fs.writeFileSync('sw.js',updatedWorker);
   fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.20 · 학습 1','UI 업데이트 테스트'));
   await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
-  await page.waitForFunction(()=>document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트',null,{timeout:120000});
-  await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+  await page.locator('#updateNotice').waitFor({state:'visible',timeout:120000});
+  assert.notEqual(await page.locator('#refreshUi').textContent(),'UI 업데이트 테스트');
+  assert.deepEqual(await storageSnapshot(),saved);
+  await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting,null,{timeout:120000});
+  await page.locator('#applyUpdate').click();
+  assert.notEqual(await page.locator('#refreshUi').textContent(),'UI 업데이트 테스트');
+  assert.deepEqual(await storageSnapshot(),saved);
+  // Closing the old client is required; no forced takeover during study.
+  await page.close();
+  for(let tries=0;tries<10;tries++){
+   await new Promise(r=>setTimeout(r,500));
+   page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
+   await page.goto('http://127.0.0.1:8765/',{waitUntil:'load',timeout:120000});
+   if(await page.locator('#refreshUi').textContent()==='UI 업데이트 테스트')break;
+   if(tries<9)await page.close();
+  }
+  assert.equal(await page.locator('#refreshUi').textContent(),'UI 업데이트 테스트');
+  await page.waitForFunction(()=>typeof document.querySelector('#navPersonal')?.onclick==='function');
+  assert.deepEqual(await storageSnapshot(),saved);
+  await page.locator('#navPersonal').click();
+  await page.locator('#list article').filter({hasText:'A personal test sentence.'}).waitFor({state:'visible',timeout:15000});
+  assert.deepEqual(await storageSnapshot(),saved);
  }finally{fs.writeFileSync('sw.js',oldWorker);fs.writeFileSync('index.html',oldHtml)}
- await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
- assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
+ await context.setOffline(true);await page.reload({waitUntil:'load'});await page.waitForFunction(()=>typeof document.querySelector('#navPersonal')?.onclick==='function');assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();await page.locator('#list article').filter({hasText:'A personal test sentence.'}).waitFor({state:'visible',timeout:15000});
+ assert.deepEqual(await storageSnapshot(),saved);assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, explicit update, raw storage preserved, offline reload; no uncaught errors');
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
