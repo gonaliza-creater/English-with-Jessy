@@ -53,3 +53,12 @@ console.log(JSON.stringify(result));console.log('All unit/data/cache manifest ch
  assert.equal(button.getAttribute('aria-pressed'),'false');
  console.log('Mock recognition: matching score, permission denial and button reset passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
+const {studyIds,studyKey,studyRecord}=require('./jessy-core');
+const rows=[['One','하나','A'],['Two','둘','A'],['Three','셋','A']], saved={}, history={};
+saved[studyKey(rows[1])]=5;saved[studyKey(rows[2])]=7;
+assert.deepEqual(studyIds(rows,'saved',saved,history),[2,1]);
+studyRecord(history,rows[0],'review',50,1);studyRecord(history,rows[1],'listen',undefined,5);studyRecord(history,rows[2],'review',90,7);
+assert.deepEqual(studyIds(rows,'review',saved,history),[0,2,1]);assert.deepEqual(studyIds(rows,'history',saved,history),[2,1,0]);
+studyRecord(history,rows[0],'listen',undefined,8);assert.equal(history[studyKey(rows[0])].lastScore,50);assert.equal(history[studyKey(rows[0])].listens,1);
+delete saved[studyKey(rows[1])];assert.deepEqual(studyIds(rows,'saved',saved,history),[2]);assert.deepEqual(studyIds(rows,'saved',JSON.parse(JSON.stringify(saved)),{}),[2]);
+console.log('Saved / review priority / history / stable storage checks passed.');

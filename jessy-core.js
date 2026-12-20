@@ -17,5 +17,20 @@
    return {score,level:score>=90?5:score>=75?4:score>=55?3:score>=30?2:1};
  }
  const selectedIds=(visible,chosen)=>visible.filter(i=>chosen.has(i));
- const api={words,compare,selectedIds};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.JessyCore=api;
+ const studyKey=r=>JSON.stringify(r.slice(0,3));
+ function studyIds(rows,tab,saved,history){
+   const matches=[];
+   for(let i=0;i<rows.length;i++){
+     const key=studyKey(rows[i]),h=history[key];
+     if(tab==='saved'?Object.hasOwn(saved,key):!!h)matches.push({i,at:tab==='saved'?saved[key]:h.lastAt,weak:tab==='review'&&typeof h?.lastScore==='number'&&h.lastScore<75});
+   }
+   return matches.sort((a,b)=>Number(b.weak)-Number(a.weak)||b.at-a.at||a.i-b.i).map(x=>x.i);
+ }
+ function studyRecord(history,row,kind,score,now=Date.now()){
+   const key=studyKey(row),old=history[key]||{listens:0,reviews:0};
+   const next={...old,lastAt:now,listens:old.listens+(kind==='listen'?1:0),reviews:old.reviews+(kind==='review'?1:0)};
+   if(kind==='review')next.lastScore=score;
+   history[key]=next;return next;
+ }
+ const api={words,compare,selectedIds,studyKey,studyIds,studyRecord};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.JessyCore=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
