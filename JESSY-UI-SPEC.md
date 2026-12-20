@@ -21,3 +21,6 @@ Home / Review / Saved / History are always reachable through a four-button botto
 
 ## Compact category tiles (preview v3)
 Top-level categories use a four-column rounded tile grid at widths 380px+ (three columns on smaller phones; two at 300px or less). All eight existing labels and semantic summaries remain intact. The opened category spans the entire grid, with nested subcategories and leaf buttons arranged two across, minimum 48px targets and full-width expanded branches. Search hides category panels as before; browser/back hierarchy and data are unchanged.
+
+## Image card dashboard (preview v4)
+Explicit home group of eight near-square buttons with separate local color PNG pictograms and short labels; accessible full category names. Four columns at normal phone widths, including 320px, three only at very narrow widths. Hide duplicate long tree on landing; clicking a card invokes the original category summary handler, showing the selected branch, preserving original history/back, filters, study menus and data. Place study summary after the main category area on landing. Cache version v4 refreshes UI resources with an offline fallback. Pictograms rasterized from Noto Color Emoji (Google and contributors; font SIL OFL 1.1); no font redistributed.

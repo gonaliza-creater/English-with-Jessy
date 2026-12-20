@@ -101,3 +101,27 @@ html[data-study-tab]:not([data-study-tab=home]) :is(.searchrow,#topics,#searchCa
 @media(max-width:379px){#topics{grid-template-columns:repeat(3,minmax(0,1fr))}#topics>details>summary{min-height:78px}}
 @media(min-width:380px){#topics>details>summary{font-size:14px}}
 @media(max-width:300px){#topics{grid-template-columns:repeat(2,minmax(0,1fr))}#topics details[open]>:is(details,button){width:calc(100% - 4px)}}
+
+/* Explicit home image-card board: not a restyled list, and never a second category tree. */
+#j-home-categories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0 6px;align-items:stretch}
+#j-home-categories .j-category-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;width:100%;aspect-ratio:1/1;min-height:77px;padding:6px 3px;margin:0;border:1px solid var(--line);border-radius:15px;background:var(--panel);color:var(--ink);box-shadow:0 2px 8px #59448a0d}
+#j-home-categories .j-category-card img{display:block;flex:none;width:40px;height:40px;object-fit:contain}
+#j-home-categories .j-category-card span{display:block;font-size:13px;line-height:1.2;font-weight:700;text-align:center;overflow-wrap:anywhere}
+html[data-theme=purple] #j-home-categories .j-category-card{background:#f7f3fe;border-color:#ded4f2;color:#30234b}
+html[data-theme=purple] #j-home-categories .j-category-card:nth-child(4n+2){background:#f1ebfc}
+html[data-theme=purple] #j-home-categories .j-category-card:nth-child(4n+3){background:#f4f0ff}
+html[data-theme=purple] #j-home-categories .j-category-card:nth-child(4n+4){background:#f0eafa}
+#j-home-categories .j-category-card:active{transform:scale(.97)}
+html.j-category-landing #topics,html.j-category-landing #nav{display:none!important}
+html.j-category-open #topics>details:not([open]){display:none!important}
+html.j-category-landing main>h1{margin:3px 0 5px;font-size:clamp(19px,5vw,25px);gap:8px!important}
+html.j-category-landing main>h1 img{width:38px;height:38px}
+html.j-category-landing main>h1+p{display:none}
+html.j-category-landing #themeBar{margin-bottom:2px;min-height:36px}
+html.j-category-landing #themeSelect{min-height:36px;padding:5px 8px}
+html.j-category-landing main>section:has(#j-home-categories){padding:9px;margin:5px 0}
+html.j-category-landing #myLessons{margin:4px 0}
+html.j-category-landing #j-options{margin:4px 0}
+html.j-category-landing #j-dashboard{margin-top:6px}
+@media(max-width:350px){#j-home-categories{gap:5px}#j-home-categories .j-category-card{min-height:70px;padding:5px 2px;gap:4px}#j-home-categories .j-category-card img{width:34px;height:34px}#j-home-categories .j-category-card span{font-size:12px}}
+@media(max-width:280px){#j-home-categories{grid-template-columns:repeat(3,minmax(0,1fr))}}
