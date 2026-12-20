@@ -125,3 +125,15 @@ html.j-category-landing #j-options{margin:4px 0}
 html.j-category-landing #j-dashboard{margin-top:6px}
 @media(max-width:350px){#j-home-categories{gap:5px}#j-home-categories .j-category-card{min-height:70px;padding:5px 2px;gap:4px}#j-home-categories .j-category-card img{width:34px;height:34px}#j-home-categories .j-category-card span{font-size:12px}}
 @media(max-width:280px){#j-home-categories{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Every category level uses the very same image card grid; native tree stays available to its handlers. */
+html.j-category-board-mode #topics{display:none!important}
+html.j-category-open main>h1{font-size:clamp(19px,5vw,25px);margin:3px 0 5px}
+html.j-category-open main>h1 img{width:38px;height:38px}
+html.j-category-open main>h1+p{display:none}
+html.j-category-open #themeBar{margin-bottom:2px}
+html.j-category-open #nav{display:flex;gap:5px;margin:5px 0}
+html.j-category-open #nav #trail{flex:1;line-height:1.35;font-size:13px}
+html.j-category-open #j-home-categories .j-category-card{aspect-ratio:1/1;height:auto;min-height:77px;overflow-wrap:anywhere}
+html.j-category-open #j-home-categories .j-category-card span{font-size:12px;line-height:1.22}
+@media(max-width:350px){html.j-category-open #j-home-categories .j-category-card{min-height:70px}}

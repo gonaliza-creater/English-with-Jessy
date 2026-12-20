@@ -62,3 +62,21 @@ assert.deepEqual(studyIds(rows,'review',saved,history),[0,2,1]);assert.deepEqual
 studyRecord(history,rows[0],'listen',undefined,8);assert.equal(history[studyKey(rows[0])].lastScore,50);assert.equal(history[studyKey(rows[0])].listens,1);
 delete saved[studyKey(rows[1])];assert.deepEqual(studyIds(rows,'saved',saved,history),[2]);assert.deepEqual(studyIds(rows,'saved',JSON.parse(JSON.stringify(saved)),{}),[2]);
 console.log('Saved / review priority / history / stable storage checks passed.');
+/* Every nested card points at the original summary or leaf action. */
+{
+ const nav=fs.readFileSync('jessy-ux.js','utf8');
+ const start=nav.lastIndexOf('const directItems='),end=nav.indexOf("$('nav').after(board)",start);
+ const make=(tag,text='')=>({tagName:tag,textContent:text,children:[],attrs:{},open:false,append(...x){this.children.push(...x)},replaceChildren(...x){this.children=x},setAttribute(k,v){this.attrs[k]=v},click(){this.clicked=(this.clicked||0)+1},querySelector(){return this.children[0]}});
+ const leaf=make('BUTTON','기차역'),summary=make('SUMMARY','교통'),sub=make('DETAILS');sub.open=true;sub.append(summary,leaf);
+ const parent=make('DETAILS');parent.open=true;parent.append(make('SUMMARY','장소'),sub);
+ const container=make('DIV');container.append(parent);const board=make('DIV');
+ const context={container,board,categories:[parent],labels:['장소'],images:['top'],subImages:{train:'train',airport:'airport'},document:{createElement:t=>make(t.toUpperCase())},requestAnimationFrame:()=>{}};
+ vm.createContext(context);vm.runInContext(nav.slice(start,end),context);
+ assert.equal(vm.runInContext('categoryPath(container).length',context),2);
+ vm.runInContext('drawBoard(categoryPath(container).at(-1),categoryPath(container))',context);
+ assert.equal(board.children.length,1);assert.equal(board.children[0].children[0].src,'train');
+ board.children[0].onclick();assert.equal(leaf.clicked,1);
+ sub.open=false;vm.runInContext('drawBoard(categoryPath(container).at(-1),categoryPath(container))',context);assert.equal(board.children[0].attrs['aria-label'],'교통');board.children[0].onclick();assert.equal(summary.clicked,1);
+ assert.equal(vm.runInContext("pictureFor('공항',0)",context),'airport');
+ console.log('Nested cards: branch/leaf click, image mapping and back-path checks passed');
+}
