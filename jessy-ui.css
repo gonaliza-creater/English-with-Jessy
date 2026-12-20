@@ -137,3 +137,45 @@ html.j-category-open #nav #trail{flex:1;line-height:1.35;font-size:13px}
 html.j-category-open #j-home-categories .j-category-card{aspect-ratio:1/1;height:auto;min-height:77px;overflow-wrap:anywhere}
 html.j-category-open #j-home-categories .j-category-card span{font-size:12px;line-height:1.22}
 @media(max-width:350px){html.j-category-open #j-home-categories .j-category-card{min-height:70px}}
+
+/* Compact reading mode: keep touch targets and text legible, remove surrounding dead space. */
+html.j-category-open main,html.search-active main{padding-top:6px;padding-inline:7px}
+html.j-category-open main>h1,html.j-category-open #themeBar,html.search-active main>h1,html.search-active main>h1+p,html.search-active #themeBar{display:none}
+html.j-category-open main>section:has(#j-home-categories),html.search-active main>section:has(.searchrow){padding:6px;margin:4px 0;border-radius:11px}
+html.j-category-open #nav{margin:3px 0;gap:4px}
+html.j-category-open #nav #back{min-height:48px;margin:0;padding:6px 9px}
+html.j-category-open #nav #trail{font-size:13px;line-height:1.3;min-width:0}
+html.j-category-open:has(#j-home-categories:not([hidden])) :is(#myLessons,#j-options,#j-dashboard),
+html.search-active #myLessons{display:none!important}
+html.j-category-open #j-home-categories{gap:5px;margin:5px 0 2px;grid-template-columns:repeat(4,minmax(0,1fr))}
+html.j-category-open #j-home-categories .j-category-card{aspect-ratio:auto;min-height:65px;padding:4px 3px;gap:3px;border-radius:10px;box-shadow:none}
+html.j-category-open #j-home-categories .j-category-card img{width:31px;height:31px}
+html.j-category-open #j-home-categories .j-category-card span{font-size:13px;font-weight:650;line-height:1.25;overflow-wrap:anywhere}
+@media(min-width:420px){html.j-category-open #j-home-categories{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:560px){html.j-category-open #j-home-categories{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:300px){html.j-category-open #j-home-categories{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Compact full sentences: no truncation, 48px touch targets, and fewer empty gaps. */
+#list{display:grid;gap:5px}
+#list article{padding:8px;margin:0;border-radius:10px;gap:4px}
+#list article .j-sentence{gap:6px;align-items:center}
+#list article .j-check{min-width:48px;min-height:48px;border-radius:8px}
+#list article b{line-height:1.3;font-size:var(--j-en)}
+#list article p.j-meaning{line-height:1.38;margin:0}
+#list article small{font-size:12px;line-height:1.25;overflow-wrap:anywhere}
+#list .j-card-buttons{gap:4px;flex-wrap:wrap}
+#list .j-card-buttons button{min-height:48px;padding:5px 6px;font-size:14px;border-radius:8px}
+#list .j-score{padding:7px;font-size:14px}
+#j-privacy{font-size:12px;line-height:1.35;margin:4px 2px 6px}
+#j-options{padding-inline:7px;margin:4px 0}
+#j-options>summary{min-height:48px;font-size:14px}
+#myLessons{margin:4px 0}
+#list>p{margin:6px 2px}
+#list article:focus-within{scroll-margin-bottom:8px}
+/* Playback controls sit above the bottom nav, reachable with the thumb even mid-list. */
+#j-actions{position:fixed;top:auto;bottom:calc(var(--j-nav-height) + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(calc(100% - 14px),636px);z-index:19;margin:0;padding:5px;gap:3px;border-radius:11px;box-shadow:0 -3px 18px #241a3a17}
+#j-actions button{min-height:48px;padding:4px 5px;font-size:13px;white-space:normal;line-height:1.2}
+#j-actions #count,#j-actions #status{font-size:12px;line-height:1.25}
+#j-actions #status{max-height:2.5em;overflow:auto}
+html:has(#j-actions:not([hidden])){scroll-padding-bottom:calc(var(--j-nav-height) + env(safe-area-inset-bottom,0px) + 125px);scroll-padding-top:8px}
+main:has(#j-actions:not([hidden])){padding-bottom:calc(var(--j-nav-height) + env(safe-area-inset-bottom,0px) + 125px)}
+@media(max-width:360px){#list .j-card-buttons button{font-size:13px}#list article{padding:7px}}
