@@ -1,0 +1,15 @@
+# Jessy multilingual UI v1 — 2026-12-20
+
+## Shared contract
+- Mobile-first, existing dark/navy/green themes preserved; 48 CSS px target, visible keyboard focus, minimum 16px fields, 22px target / 17px translation text; reduced motion.
+- Search -> results -> select -> play / follow. Category tree hidden while searching. Settings (language order, rate, repetition, gap, music) collapsed; sticky playback strip and visible selected count.
+- No invented pronunciation metrics. Browser recognition yields transcript-based word agreement (0–100, five bands); unavailable, permission denied, silence and network failure show explicit status without a score. Acoustic pronunciation, intonation and fluency require a validated engine and reference recordings. Never label transcript agreement as pronunciation precision.
+- Voice search / review must not run concurrently with playback; stop cancels pending utterance and microphone. Provide a visible privacy notice about browser speech service processing.
+- Per-language adapter: target BCP-47 locale, interface/translation locale, message dictionary, text direction, segmentation via Intl.Segmenter where supported; choose and validate voice/recognizer separately per device. No speculative bilingual recognition. Test Chinese/Japanese word segmentation, Hindi/Nepali scripts, Spanish/Indonesian/Russian, and Korean target. Keep language-specific storage/cache namespace and stable sentence IDs.
+- Preserve personal data keys, grammar, category tree, theme, rate, music and backup compatibility. All data blobs unchanged. No auto merge.
+- Release gates: unit/data checks; Android Chrome and iOS Safari install/offline/reload/update; native real microphone and TTS; touch/focus/screen reader; no stale service worker; no data loss. Targets (not measured): load ≤2s, search ≤300ms, playback start ≤500ms.
+- Future work: real-device performance, review/learning history, random playback, background playback, adaptive font size, bottom nav; implement only after regression tests. This release candidate implements the core search, playback and review flow, not the full earlier mockup.
+
+## Verification
+Production before changes: delivery search 190 results / 50 shown; selecting two updates count and pressing selected play displays first selected sentence; actual audio not verified. No per-card follow-up assessment on production. Screenshot showed controls occupying first screen.
+Local Node test: 40,070 source rows; indexed pattern matching equals original for each row. Timing varies by machine. All existing script assets byte-identical; cache contains new assets. Browser executable unavailable in local test runtime, so visual/speech/installation candidate testing remains open.

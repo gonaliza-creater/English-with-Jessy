@@ -1,0 +1,36 @@
+/* Shared Jessy UI tokens: preserve the three existing themes. */
+:root{--j-touch:48px;--j-radius:16px;--j-space:8px;--j-en:22px;--j-ko:17px}
+html{scroll-padding-top:112px}
+body{font-size:16px}
+main{padding:12px 12px 90px}
+h1{font-size:clamp(22px,5vw,29px);margin:8px 0}h1 img{width:48px;height:48px}
+main>p{margin-bottom:12px}
+section,article{border-radius:var(--j-radius);padding:14px;box-shadow:none}
+button,select,summary,input:not([type=checkbox]):not([type=range]),textarea{min-height:var(--j-touch)}
+.searchrow #search,.searchrow #voiceSearch,.searchrow #find{height:48px;min-height:48px;max-height:none}
+#search{font-size:16px}#nav{min-width:0}#trail{overflow-wrap:anywhere}
+#j-options{border:1px solid var(--line);border-radius:12px;padding:0 10px;margin:8px 0}
+#j-options>summary{display:flex;align-items:center;cursor:pointer;font-weight:650}
+#j-options>summary::after{content:'▾';margin-left:auto}
+#j-options>div{display:flex;align-items:center;flex-wrap:wrap;gap:4px;padding-bottom:8px}
+#j-options #musicSettings{width:100%;margin:4px 0}
+#j-actions{position:sticky;top:0;z-index:3;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px -4px 0;display:grid;grid-template-columns:1fr 1fr auto;gap:4px}
+#j-actions button{margin:0;font-size:14px;padding:6px 8px}#j-actions #count,#j-actions #status{grid-column:1/-1;margin:0;font-size:13px;line-height:1.35}
+#j-actions #status:empty{display:none}#j-actions #status{max-height:3em;overflow:auto}
+#j-actions #selected:not(:disabled){background:var(--accent);color:white}
+#j-actions button:disabled{opacity:.5}
+#list article{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#list article .j-sentence{display:flex;align-items:flex-start;gap:8px}
+#list article .j-check{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;cursor:pointer;border:1px solid var(--line);border-radius:10px}
+#list article input[type=checkbox]{width:23px;height:23px;margin:0}
+#list article b{font-size:var(--j-en);font-weight:700;line-height:1.4;align-self:center}
+#list article p.j-meaning{font-size:var(--j-ko);margin:0;line-height:1.5}
+#list article small{font-size:13px}
+.j-card-buttons{display:flex;flex-wrap:wrap;gap:6px}.j-card-buttons button{flex:1;margin:0}
+.j-score{border:1px solid var(--line);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.j-score progress{width:100%;accent-color:var(--accent)}.j-score p{margin:5px 0}
+.j-score strong{font-size:20px}.j-score .j-score-note{font-size:13px;color:var(--muted)}
+#j-privacy{font-size:13px;color:var(--muted);margin:8px 0}
+#j-actions[hidden],#j-privacy[hidden]{display:none!important}
+@media(max-width:360px){:root{--j-en:20px;--j-ko:16px}main{padding-inline:8px}section,article{padding:10px}.searchrow #find,.searchrow #voiceSearch{flex-basis:48px;width:48px;min-width:48px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
