@@ -38,7 +38,10 @@ const fs=require('node:fs');
  // Simulate a new PWA shell revision on the same origin after the first worker has activated.
  const oldWorker=fs.readFileSync('sw.js','utf8'),oldHtml=fs.readFileSync('index.html','utf8');
  try{
-  fs.writeFileSync('sw.js',oldWorker.replace('jessy-ui-20261220-study1','jessy-ui-20261220-study1-test'));
+  const cacheName=oldWorker.match(/\bconst\s+CACHE\s*=\s*['"]([^'"]+)['"]/)[1];
+  const updatedWorker=oldWorker.replace(cacheName,cacheName+'-test');
+  assert.notEqual(updatedWorker,oldWorker);
+  fs.writeFileSync('sw.js',updatedWorker);
   fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.20 · 학습 1','UI 업데이트 테스트'));
   await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
   await page.waitForFunction(()=>document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트',null,{timeout:120000});
