@@ -31,7 +31,9 @@ const files=[...html.matchAll(/<script[^>]+src=["']([^"']+)["']/g)].map(m=>m[1])
 const dataFiles=files.filter(p=>/^(travel(?:-\d+)?|greetings|grammar-\d+|beginner-\d+)\.js$/.test(p));
 const diskFiles=fs.readdirSync(root).filter(p=>/^(travel(?:-\d+)?|greetings|grammar-\d+|beginner-\d+)\.js$/.test(p));
 const missingScripts=diskFiles.filter(p=>!dataFiles.includes(p));
-const missingCache=dataFiles.filter(p=>!sw.includes("'./"+p+"'")&&!sw.includes('"./'+p+'"'));
+const lockMatch=sw.match(/^const LOCK=(\{.*\});$/m);
+const lock=lockMatch?JSON.parse(lockMatch[1]):null;
+const missingCache=dataFiles.filter(p=>lock?!Object.hasOwn(lock,p):!sw.includes("'./"+p+"'")&&!sw.includes('"./'+p+'"'));
 if(missingScripts.length||missingCache.length)throw Error(JSON.stringify({missingScripts,missingCache}));
 const ctx=vm.createContext({window:{}},{codeGeneration:{strings:false,wasm:false}});
 for(const file of dataFiles)vm.runInContext(read(file),ctx,{filename:file,timeout:3000});
