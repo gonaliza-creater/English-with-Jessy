@@ -495,4 +495,55 @@ function wbExample(a,w){const needle=wbId(w);if(!needle)return null;const escape
  window.addEventListener('storage',e=>{if(e.key===wbKey&&panel.open){revealed.clear();draw()}});
  window.addEventListener('popstate',()=>{panel.open=false;revealed.clear()});
 })();
+
+/* RC10: finite, prewritten scenario practice; no live AI or network. */
+const jessyRoleplayScripts=[{"title":"공항 체크인","category":"여행 · 체크인","turns":[["May I see your passport?","여권을 보여주시겠어요?","Here is my passport.",["Could I have an aisle seat?","Here is your boarding pass."],"Here is ...는 물건을 상대에게 직접 건넬 때 쓰는 표현입니다."],["Do you have any bags to check?","위탁할 짐이 있나요?","Just this one.",["Where is the check-in counter?","Could I have a window seat?"],"Just this one은 눈앞의 짐 하나만 있다는 뜻입니다."]]},{"title":"호텔 객실 문의","category":"여행 · 호텔","turns":[["Good afternoon. How can I help you?","안녕하세요. 무엇을 도와드릴까요?","I'd like to book a room.",["The room is too noisy.","I left something in my room."],"I'd like to + 동사원형은 하고 싶은 일을 정중히 말하는 표현입니다."],["How long will you be staying?","얼마나 머무르실 예정인가요?","I'd like a room for two nights.",["Could I have an extra towel?","Where is the elevator?"],"for two nights는 숙박 기간을 나타냅니다."]]},{"title":"식당 주문","category":"여행 · 식당","turns":[["Are you ready to order?","주문하시겠어요?","I'd like the steak, please.",["Can we split the bill?","Could I see the dessert menu?"],"I'd like + 음식명은 원하는 메뉴를 정중하게 주문하는 표현입니다."],["Still or sparkling water?","일반 생수와 탄산수 중 무엇으로 드릴까요?","Still water, please.",["Could you heat this up?","Could I get a receipt?"],"still water는 탄산이 없는 생수입니다."]]}];
+function jessyRoleplayBuild(rows,scripts=jessyRoleplayScripts){
+ const byKey=new Map(rows.filter(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string'&&v.trim())).map(r=>[JSON.stringify([r[0],r[2]]),r]));
+ return scripts.flatMap(s=>{
+  const turns=s.turns.map(([prompt,ko,answer,distractors,explanation])=>{
+   const candidates=[answer,...distractors].map(en=>byKey.get(JSON.stringify([en,s.category])));
+   if(candidates.length!==3||candidates.some(r=>!r)||new Set(candidates.map(r=>r[0])).size!==3||new Set(candidates.map(r=>r[1])).size!==3)return null;
+   return {prompt,ko,row:candidates[0],options:candidates,explanation};
+  });
+  return turns.length&&turns.every(Boolean)?[{title:s.title,turns}]:[];
+ });
+}
+function jessyRoleplayOptions(options,rng=Math.random){
+ const a=options.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;
+}
+(()=>{
+ const el=(tag,t='')=>{const n=document.createElement(tag);n.textContent=t;return n};
+ const button=(t,fn)=>{const b=el('button',t);b.type='button';b.onclick=fn;return b};
+ const launch=button('상황별 대화 연습',open);launch.style.gridColumn='1 / -1';$('studyCard').append(launch);
+ const panel=el('section');panel.id='commercialRoleplay';panel.hidden=true;panel.setAttribute('aria-label','상황별 대화 연습');$('list').before(panel);
+ let generation=0;
+ function close(focus=false){if(panel.hidden)return;generation++;stop();panel.hidden=true;panel.replaceChildren();if(focus)launch.focus()}
+ function shell(title){panel.replaceChildren();panel.append(el('h2',title),button('대화 연습 닫기',()=>close(true)));panel.hidden=false}
+ function open(){generation++;stop();shell('상황별 대화 연습');panel.append(el('p','미리 구성된 대화입니다. 상황에 맞는 등록 표현을 선택하세요. 실시간 회화나 발음 평가는 아닙니다.'));
+  const scenarios=jessyRoleplayBuild(baseLessons);if(!scenarios.length)panel.append(el('p','등록 문장을 찾을 수 없습니다.'));
+  for(const scene of scenarios)panel.append(button(scene.title,()=>start(scene)));panel.scrollIntoView({block:'start'});
+ }
+ function start(scene){generation++;stop();let score=0,index=0;function draw(){
+  const current=++generation;shell(scene.title);panel.append(button('다른 상황 선택',open));
+  if(index===scene.turns.length){const result=el('p','대화 완료 · '+score+'/'+scene.turns.length+' 정답');result.setAttribute('role','status');panel.append(result,button('다시 연습',()=>start(scene)));return}
+  const q=scene.turns[index];let answered=false;
+  const heading=el('h3',(index+1)+'/'+scene.turns.length+' · 상대방');heading.tabIndex=-1;panel.append(heading,el('p',q.prompt),el('p',q.ko));
+  const result=el('p');result.setAttribute('role','status');result.style.overflowWrap='anywhere';
+  const listen=button('상대방 듣기',()=>{if(current!==generation)return;stop();try{const synth=window.speechSynthesis,voice=synth?.getVoices().find(v=>v.localService&&/^en(?:-|$)/i.test(v.lang));if(!voice)throw Error();const u=new SpeechSynthesisUtterance(q.prompt);u.voice=voice;u.lang=voice.lang;u.rate=Number($('rate').value)||1;u.onerror=()=>{if(current===generation)audio.textContent='기기 음성 재생 실패'};synth.speak(u);audio.textContent=''}catch(e){audio.textContent='기기 내 영어 음성을 사용할 수 없습니다.'}});
+  const audio=el('p');audio.setAttribute('role','status');panel.append(listen,audio,el('p','나의 답변 선택'));
+  const group=el('div');group.style.display='grid';group.style.gap='6px';
+  const next=button('다음 대화',()=>{if(current!==generation||!answered)return;stop();index++;draw()});next.disabled=true;
+  const options=jessyRoleplayOptions(q.options);
+  for(const row of options){const b=button(row[0],()=>{if(current!==generation||answered)return;answered=true;const ok=row[0]===q.row[0];if(ok)score++;for(const child of group.children)child.disabled=true;
+   result.textContent=(ok?'정답입니다. ':'등록된 답변: ')+q.row[0]+' · '+q.row[1]+' · '+q.explanation;
+   recordStudy(q.row,ok?'listen':'again');next.disabled=false;next.focus();
+  });b.style.textAlign='left';b.style.overflowWrap='anywhere';group.append(b)}
+  panel.append(group,result,next);heading.focus();
+ }draw()}
+ for(const id of ['navHome','navToday','navReview','navPersonal','continueStudy','tileNav','find','back','voiceSearch'])$(id).addEventListener('click',()=>close(),true);
+ $('search').addEventListener('keydown',e=>{if(e.key==='Enter')close()},true);window.addEventListener('popstate',()=>close());
+ const quiz=$('commercialQuiz');if(quiz&&typeof MutationObserver==='function')new MutationObserver(()=>{if(!quiz.hidden)close()}).observe(quiz,{attributes:true,attributeFilter:['hidden']});
+})();
+
 </script></html>
