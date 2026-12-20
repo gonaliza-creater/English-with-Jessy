@@ -18,3 +18,6 @@ Mock-based integration checks: two selected sentences × three rounds, infinite-
 
 ## Four mobile destinations (preview v2)
 Home / Review / Saved / History are always reachable through a four-button bottom bar with accessible current-page state, 56px targets and bottom safe-area padding. Home preserves the original search, categories and personal lessons. Review prioritizes successful recognition scores below 75, then most recent practice; History uses only completed playback/recognition, never synthetic scores. Saved bookmarks use stable three-field sentence keys. All new study records are local to the device/origin, separate from old personal-sentence storage. Purple is the new default, with previous themes retained; palette tokens are language-independent. Real microphone/TTS and iOS/Android installation still require device QA.
+
+## Compact category tiles (preview v3)
+Top-level categories use a four-column rounded tile grid at widths 380px+ (three columns on smaller phones; two at 300px or less). All eight existing labels and semantic summaries remain intact. The opened category spans the entire grid, with nested subcategories and leaf buttons arranged two across, minimum 48px targets and full-width expanded branches. Search hides category panels as before; browser/back hierarchy and data are unchanged.
