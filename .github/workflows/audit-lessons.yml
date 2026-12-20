@@ -1,0 +1,29 @@
+name: Audit English learning data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'travel*.js'
+      - 'greetings.js'
+      - 'grammar-*.js'
+      - 'beginner-*.js'
+      - 'index.html'
+      - 'sw.js'
+      - 'tools/audit-lessons.mjs'
+      - '.github/workflows/audit-lessons.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit checked-out commit
+        run: node tools/audit-lessons.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jessy-audit
+          path: jessy-audit.json
+          retention-days: 7
