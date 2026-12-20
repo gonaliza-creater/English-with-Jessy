@@ -11,6 +11,20 @@ const fs=require('node:fs');
   window.SpeechRecognition=class {start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:'airport'}]],resultIndex:0});this.onend?.()},10)} abort(){this.onend?.()}};
  });
  const page=await context.newPage(),errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ const stages=[];
+ let baseline;
+ async function storage(){return page.evaluate(()=>({personal:localStorage.getItem('jessy'),study:localStorage.getItem('jessy-study-v1')}))}
+ async function checkPersonal(stage){
+  // Do not retry a click or silently accept a missing row: distinguish early navigation from persistence.
+  await page.waitForFunction(()=>typeof document.querySelector('#navPersonal')?.onclick==='function' && typeof document.querySelector('#save')?.onclick==='function',null,{timeout:30000});
+  const before=await storage();
+  assert.deepEqual(before,baseline,stage+': raw stored data changed before navigation');
+  await page.locator('#navPersonal').click();
+  try{await page.locator('#list article').filter({hasText:'A personal test sentence.'}).first().waitFor({state:'visible',timeout:10000});}
+  catch(e){const state=await page.evaluate(()=>({ready:document.readyState,nav:document.querySelector('#navPersonal')?.getAttribute('aria-current'),listCount:document.querySelectorAll('#list article').length,personalListCount:document.querySelectorAll('#personalList article').length,controller:!!navigator.serviceWorker.controller,version:document.querySelector('#refreshUi')?.textContent,trail:document.querySelector('#trail')?.textContent})); console.error(stage,JSON.stringify(state), 'storageEqual',JSON.stringify(await storage())===JSON.stringify(baseline), 'pageErrors',errors);throw e}
+  assert.deepEqual(await storage(),baseline,stage+': raw stored data changed after navigation');
+  stages.push(stage);console.log('PASS persistence stage: '+stage);
+ }
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'load',timeout:120000});
  const tileCount=await page.locator('#tileNav button').count();assert.equal(tileCount,9);
  assert(await page.locator('#studyCard').isVisible());
@@ -31,10 +45,11 @@ const fs=require('node:fs');
  await page.evaluate(()=>window._speechFail=true);
  await page.locator('#list article').first().locator('button',{hasText:'듣기'}).click();await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('음성 재생 실패'));
  await page.locator('#navPersonal').click();await page.locator('#addKo').fill('테스트 개인 문장');await page.locator('#addEn').fill('A personal test sentence.');await page.locator('#save').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+ baseline=await storage();assert(JSON.parse(baseline.personal).some(r=>r[0]==='A personal test sentence.'),'saved row absent in storage');assert(baseline.study,'study records absent');
  await page.locator('#navHome').click();
  await page.evaluate(()=>navigator.serviceWorker.ready);
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:120000});
- await page.reload({waitUntil:'load'});await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+ await page.reload({waitUntil:'load'});await checkPersonal('initial reload');
  // Simulate a new PWA shell revision on the same origin after the first worker has activated.
  const oldWorker=fs.readFileSync('sw.js','utf8'),oldHtml=fs.readFileSync('index.html','utf8');
  try{
@@ -43,11 +58,11 @@ const fs=require('node:fs');
   assert.notEqual(updatedWorker,oldWorker);
   fs.writeFileSync('sw.js',updatedWorker);
   fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.20 · 학습 1','UI 업데이트 테스트'));
-  await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
+  await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();if(!r)throw Error('No service worker registration');await r.update()});
   await page.waitForFunction(()=>document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트',null,{timeout:120000});
-  await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+  await checkPersonal('worker update');
  }finally{fs.writeFileSync('sw.js',oldWorker);fs.writeFileSync('index.html',oldHtml)}
- await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
- assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
+ await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await checkPersonal('offline reload');
+ assert.deepEqual(stages,['initial reload','worker update','offline reload']); assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
