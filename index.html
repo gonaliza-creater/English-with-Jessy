@@ -437,4 +437,45 @@ function checkJessyOrdering(q,ids){
  $('search').addEventListener('keydown',e=>{if(e.key==='Enter')close()},true);window.addEventListener('popstate',close);
 })();
 
+
+// RC8 local wordbook, manual meaning, no external API.
+const wbKey='jessy-wordbook-v1',wbIntervals=[1,3,7,14,30];
+const wbId=s=>s.normalize('NFKC').trim().toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ');
+function wbValid(a){return Array.isArray(a)&&a.length<=2000&&a.every(x=>x&&typeof x.word==='string'&&x.word.trim()&&x.word.length<=100&&typeof x.meaning==='string'&&x.meaning.trim()&&x.meaning.length<=300&&typeof x.favorite==='boolean'&&Number.isInteger(x.stage)&&x.stage>=0&&x.stage<=5&&Number.isFinite(x.due)&&x.due>=0&&Number.isSafeInteger(x.misses)&&x.misses>=0)&&new Set(a.map(x=>wbId(x.word))).size===a.length}
+function wbRead(s){const raw=s.getItem(wbKey),a=raw===null?[]:JSON.parse(raw);if(!wbValid(a))throw Error('invalid');return a}
+function wbChange(s,edit){const a=edit(wbRead(s));if(!wbValid(a))throw Error('invalid');s.setItem(wbKey,JSON.stringify(a));return a}
+function wbAdd(a,word,meaning,now=Date.now()){word=word.trim();meaning=meaning.trim();const out=[...a,{word,meaning,favorite:false,stage:0,due:now,misses:0}];if(!wbValid(out))throw Error('invalid');return out}
+function wbRate(r,known,now=Date.now()){if(typeof known!=='boolean')throw Error('invalid');const stage=known?Math.min(r.stage+1,5):0;return {...r,stage,due:known?now+wbIntervals[stage-1]*86400000:now,misses:r.misses+Number(!known)}}
+function wbFilter(a,mode,now=Date.now()){return a.filter(r=>mode==='due'?r.due<=now:mode==='favorite'?r.favorite:mode==='misses'?r.misses>0:true).sort((a,b)=>a.due-b.due||a.word.localeCompare(b.word))}
+function wbExample(a,w){const needle=wbId(w);if(!needle)return null;const escaped=needle.replace(/[.*+?^$(){}|[\]\\]/g,'\\$&');const re=new RegExp('(?:^|[^\\p{L}\\p{N}])'+escaped+'(?=$|[^\\p{L}\\p{N}])','u');let best=null;for(const r of a){if(re.test(wbId(r[0]))&&(!best||r[0].length<best[0].length))best=r;if(best&&best[0].length<=needle.length+3)break}return best}
+(()=>{
+ const el=(tag,t='')=>{const n=document.createElement(tag);n.textContent=t;return n},button=(t,fn)=>{const b=el('button',t);b.type='button';b.onclick=fn;return b};
+ const panel=el('details');panel.id='commercialWordbook';panel.style.gridColumn='1 / -1';panel.append(el('summary','나의 단어장 · 간격 반복'));$('studyCard').append(panel);
+ const form=el('form'),word=el('input'),meaning=el('input');word.id='wbWord';meaning.id='wbMeaning';word.maxLength=100;meaning.maxLength=300;word.autocapitalize='none';
+ for(const x of [word,meaning]){x.required=true;x.style.width='100%';x.style.boxSizing='border-box'}
+ const wl=el('label','영어 단어·표현');wl.htmlFor=word.id;const ml=el('label','한국어 뜻 (직접 입력)');ml.htmlFor=meaning.id;
+ const submit=el('button','단어 저장');submit.type='submit';form.append(wl,word,ml,meaning,submit);panel.append(form,el('p','복습 간격: 1·3·7·14·30일. 예문은 기존 등록 문장입니다.'));
+ const status=el('p');status.setAttribute('role','status');panel.append(status);
+ const filters=el('div'),results=el('div');filters.style.display='flex';filters.style.flexWrap='wrap';filters.style.gap='4px';panel.append(filters,results);
+ let mode='due',offset=0,revealed=new Set();const buttons=[];
+ for(const [key,label] of [['due','복습'],['all','전체'],['favorite','즐겨찾기'],['misses','오답']]){const b=button(label,()=>{mode=key;offset=0;revealed.clear();draw()});buttons.push([key,b]);filters.append(b)}
+ function mutate(fn){try{wbChange(localStorage,fn);status.textContent='기기에 저장했습니다.';return true}catch(e){status.textContent='저장 실패 · 중복, 입력 길이, 저장 공간 또는 기존 기록을 확인하세요.';return false}}
+ function draw(){results.replaceChildren();let a;try{a=wbRead(localStorage);submit.disabled=false}catch(e){submit.disabled=true;status.textContent='기존 단어장 기록 읽기 실패 · 원본을 보호합니다.';return}
+  const list=wbFilter(a,mode);offset=Math.min(offset,Math.max(0,Math.floor((list.length-1)/10)*10));buttons.forEach(([k,b])=>b.setAttribute('aria-pressed',String(k===mode)));
+  results.append(el('p','전체 '+a.length+'개 · 복습 '+wbFilter(a,'due').length+'개 · 현재 '+list.length+'개'));
+  for(const row of list.slice(offset,offset+10)){const id=wbId(row.word),card=el('article');card.style.borderTop='1px solid currentColor';card.style.padding='8px 0';card.style.overflowWrap='anywhere';card.append(el('h3',row.word));
+   card.append(button('발음 듣기',()=>{stop();try{const synth=window.speechSynthesis,voice=synth?.getVoices().find(v=>v.localService&&/^en(?:-|$)/i.test(v.lang));if(!voice)throw Error();const u=new SpeechSynthesisUtterance(row.word);u.voice=voice;u.lang=voice.lang;u.rate=Number($('rate').value)||1;u.onerror=()=>{status.textContent='기기 음성 재생 실패'};synth.speak(u)}catch(e){status.textContent='기기 내 영어 음성을 사용할 수 없습니다.'}}));
+   const show=revealed.has(id);card.append(button(show?'뜻 숨기기':'뜻·예문 보기',()=>{show?revealed.delete(id):revealed.add(id);draw()}));
+   if(show){card.append(el('p',row.meaning));const example=wbExample(baseLessons,row.word);card.append(el('p',example?'등록 예문: '+example[0]:'등록 예문 없음'));if(example)card.append(el('p',example[1]));
+    for(const [known,label] of [[false,'다시 외우기'],[true,'기억했어요']])card.append(button(label,()=>{if(mutate(rs=>rs.map(r=>wbId(r.word)===id?wbRate(r,known):r)))revealed.delete(id);draw()}))}
+   card.append(el('p','오답 '+row.misses+'회 · '+(row.due<=Date.now()?'복습 가능':'다음 복습 '+new Date(row.due).toLocaleDateString('ko-KR'))));
+   card.append(button(row.favorite?'즐겨찾기 해제':'즐겨찾기 추가',()=>{mutate(rs=>rs.map(r=>wbId(r.word)===id?{...r,favorite:!r.favorite}:r));draw()}),button('삭제',()=>{if(confirm('이 단어를 삭제할까요?')){mutate(rs=>rs.filter(r=>wbId(r.word)!==id));revealed.delete(id);draw()}}));results.append(card)
+  }
+  if(offset>0)results.append(button('이전 10개',()=>{offset-=10;draw()}));if(offset+10<list.length)results.append(button('다음 10개',()=>{offset+=10;draw()}))
+ }
+ form.onsubmit=e=>{e.preventDefault();if(mutate(rs=>wbAdd(rs,word.value,meaning.value))){word.value='';meaning.value='';mode='all';offset=0;draw()}};
+ panel.addEventListener('toggle',()=>{if(panel.open){stop();draw()}else{revealed.clear();stop()}});
+ window.addEventListener('storage',e=>{if(e.key===wbKey&&panel.open){revealed.clear();draw()}});
+ window.addEventListener('popstate',()=>{panel.open=false;revealed.clear()});
+})();
 </script></html>
