@@ -13,6 +13,21 @@ const fs=require('node:fs');
  const page=await context.newPage(),errors=[]; page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'load',timeout:120000});
  const tileCount=await page.locator('#tileNav button').count();assert.equal(tileCount,9);
+ const visuals=await page.evaluate(()=>{
+  const rows=[];for(const parent of [document.querySelector('#topics'),...document.querySelectorAll('#topics details')]){
+   const labels=[...parent.children].filter(n=>['DETAILS','BUTTON'].includes(n.tagName)).map(n=>n.tagName==='DETAILS'?n.querySelector(':scope > summary').textContent:n.textContent);
+   if(parent.id==='topics')labels.push('나만의 영어 문장');
+   const used=new Set(),ids=labels.map(label=>categoryVisual(label,used).key);
+   rows.push({count:ids.length,unique:new Set(ids).size});
+  }return rows;
+ });
+ assert(visuals.length>10);assert(visuals.every(x=>x.count===x.unique));
+ const ids=await page.locator('#tileNav button').evaluateAll(nodes=>nodes.map(n=>n.dataset.visualId));assert.equal(new Set(ids).size,9);
+ assert.equal(await page.getByRole('button',{name:'직업별 영어',exact:true}).getAttribute('data-visual-id'),'extra:0');
+ assert.equal(await page.getByRole('button',{name:'비즈니스',exact:true}).getAttribute('data-visual-id'),'classic:24');
+ assert(await page.evaluate(async()=>{const im=new Image();im.src='jessy-category-scenes-extra.webp';try{await im.decode();return im.naturalWidth>0&&im.naturalHeight>0}catch{return false}}));
+ console.log('PASS: '+visuals.length+' category screens, distinct visual IDs and occupational hard-hat thumbnail');
+
  assert(await page.locator('#studyCard').isVisible());
  
  await page.locator('#tileNav button').filter({hasText:'장소'}).click();assert(await page.locator('#tileNav button').count()>1);
@@ -42,7 +57,7 @@ const fs=require('node:fs');
   const updatedWorker=oldWorker.replace(cacheName,cacheName+'-test');
   assert.notEqual(updatedWorker,oldWorker);
   fs.writeFileSync('sw.js',updatedWorker);
-  fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.20 · 학습 1','UI 업데이트 테스트'));
+  fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.22 · 이미지','UI 업데이트 테스트'));
   await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
   await page.waitForFunction(()=>document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트',null,{timeout:120000});
   await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
