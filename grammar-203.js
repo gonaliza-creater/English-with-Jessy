@@ -126,7 +126,7 @@ const notes={
     "type": "문장별 학습 해설",
     "meaning": "line threading은 가동 전 원단을 롤러 경로에 통과시키는 작업이다. used during은 그 과정에서 사용된 소재를 수식한다.",
     "example": "Include the film consumed during threading in the scrap report.",
-    "translation": "통지 작업에서 소모된 필름을 폐기 보고서에 포함하세요."
+    "translation": "원단 끼우기 작업에서 소모된 필름을 폐기 보고서에 포함하세요."
   },
   "the web tension changes whenever the unwind diameter gets smaller": {
     "name": "whenever / unwind diameter",
