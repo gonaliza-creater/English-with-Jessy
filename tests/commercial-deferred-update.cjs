@@ -22,7 +22,8 @@ async function tests(html,sw){
  reg.installing=null;fail=true;await $("refreshUi").onclick();ok($("updateMessage").textContent.includes("실패")&&!$("applyUpdate").disabled,"check failure");
  fail=false;await $("refreshUi").onclick();ok($("updateMessage").textContent.includes("대기 상태가 아닙니다"),"no waiting update");
  const handlers={};let skip=0,claim=0,broken=false,added=0;const deleted=[];
- const scope="https://candidate.test/English/",prefix="jessy-ui-commercial:"+encodeURIComponent(scope)+":",current=prefix+"rc19-deferred-update",old=prefix+"rc18-scoped-cache",other="jessy-ui-commercial:"+encodeURIComponent("https://candidate.test/Other/")+":rc18-scoped-cache";
+ const revision=sw.match(/\bconst\s+REVISION\s*=\s*['"]([^'"]+)['"]/)?.[1];ok(!!revision,"worker revision declared");
+ const scope="https://candidate.test/English/",prefix="jessy-ui-commercial:"+encodeURIComponent(scope)+":",current=prefix+revision,old=prefix+"previous-test-revision",other="jessy-ui-commercial:"+encodeURIComponent("https://candidate.test/Other/")+":rc18-scoped-cache";
  const cache={async addAll(a){added=a.length;if(broken)throw Error("install failed")}};
  const caches={async open(k){if(k!==current)throw Error("wrong cache");return cache},async keys(){return [current,old,other,"jessy-ui-commercial-legacy","production"]},async delete(k){deleted.push(k);return true}};
  const self={registration:{scope},location:{origin:"https://candidate.test"},addEventListener(k,fn){handlers[k]=fn},async skipWaiting(){skip++},clients:{async claim(){claim++}}};
