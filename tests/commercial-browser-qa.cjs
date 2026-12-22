@@ -12,6 +12,8 @@ const originalWorker=fs.readFileSync(path.join(root,'sw.js'),'utf8');
 const oldRevision=originalWorker.match(/\bconst\s+REVISION\s*=\s*['"]([^'"]+)['"]/)?.[1];
 assert.ok(oldRevision);
 const nextRevision=oldRevision+'-browser-test';
+const nextHtml=originalHtml.replace('<meta charset="utf-8">','<meta charset="utf-8"><meta name="browser-qa-revision" content="next">');
+assert.notEqual(nextHtml,originalHtml,'test must change the actual HTML shell');
 let update=false;
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.webmanifest':'application/manifest+json','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml'};
 const server=http.createServer((req,res)=>{
@@ -21,7 +23,7 @@ const server=http.createServer((req,res)=>{
  if(name==='favicon.ico'){res.writeHead(204);return res.end()}
  let body;try{body=fs.readFileSync(path.join(root,name))}catch{res.writeHead(404);return res.end()}
  if(update&&name==='sw.js')body=originalWorker.replace(oldRevision,nextRevision);
- if(update&&name==='index.html')body=originalHtml.replace(/(<\/head>)/,'<meta name="browser-qa-revision" content="next">$1');
+ if(update&&name==='index.html')body=nextHtml;
  res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream','Cache-Control':'no-store'});res.end(body);
 });
 const log=(name,data)=>console.log('PASS',name,data===undefined?'':JSON.stringify(data));
@@ -94,9 +96,17 @@ const log=(name,data)=>console.log('PASS',name,data===undefined?'':JSON.stringif
   log('waiting revision does not replace either open client');
   await page.close();await second.close();
   console.log('STEP both clients closed');
-  const reopened=await newPage();
-  console.log('STEP reopened');
-  await reopened.waitForFunction(()=>!!document.querySelector('meta[name=browser-qa-revision]'),{timeout:120000});
+  // Allow the browser to finish the activation event before opening a new controlled client.
+  // An immediate re-open may attach to the old worker before its final client detaches.
+  let reopened;
+  for(let attempt=1;attempt<=5;attempt++){
+   await new Promise(r=>setTimeout(r,1000));
+   reopened=await newPage();
+   if(await reopened.$('meta[name=browser-qa-revision]'))break;
+   console.log('STEP reopen still on old shell',attempt);
+   await reopened.close();reopened=null;
+  }
+  assert.ok(reopened,'updated shell must activate after all old clients close');
   await personal(reopened);log('new revision after closing both clients, personal retained');
   await reopened.setOfflineMode(true);
   await reopened.reload({waitUntil:'load',timeout:120000});
