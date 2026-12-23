@@ -59,8 +59,14 @@ const fs=require('node:fs');
   fs.writeFileSync('sw.js',updatedWorker);
   fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.22 · 이미지','UI 업데이트 테스트'));
   await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
-  await page.waitForFunction(()=>document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트',null,{timeout:120000});
-  await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+  // The shell label is parsed before the deferred startup work and click handlers are ready.
+  // Wait for the new document's actual application initialization, not just its markup.
+  await page.waitForFunction(()=>document.readyState==='complete'&&document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트'&&typeof document.querySelector('#navPersonal')?.onclick==='function'&&document.querySelectorAll('#tileNav button').length===9,null,{timeout:120000});
+  const savedAfterUpdate=await page.evaluate(()=>JSON.parse(localStorage.getItem('jessy')||'[]'));
+  assert(savedAfterUpdate.some(r=>r[0]==='A personal test sentence.'&&r[1]==='테스트 개인 문장'),'Personal row must remain in localStorage after the worker update');
+  await page.locator('#navPersonal').click();
+  await page.locator('#list article').filter({hasText:'A personal test sentence.'}).waitFor({state:'visible',timeout:15000});
+  assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count(),'Saved personal row must also render after initialization');
  }finally{fs.writeFileSync('sw.js',oldWorker);fs.writeFileSync('index.html',oldHtml)}
  await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
  assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
