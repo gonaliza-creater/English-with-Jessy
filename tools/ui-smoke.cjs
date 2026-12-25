@@ -59,8 +59,8 @@ const fs=require('node:fs');
   const updatedWorker=oldWorker.replace(cacheName,cacheName+'-test');
   assert.notEqual(updatedWorker,oldWorker);
   fs.writeFileSync('sw.js',updatedWorker);
-  fs.writeFileSync('index.html',oldHtml.replace('UI 2026.12.22 · 이미지','UI 업데이트 테스트'));
-  await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}).catch(()=>{});
+  fs.writeFileSync('index.html',oldHtml.replace('>업데이트 확인</button>','>UI 업데이트 테스트</button>'));
+  await page.locator('#refreshUi').click();
   // The shell label is parsed before the deferred startup work and click handlers are ready.
   // Wait for the new document's actual application initialization, not just its markup.
   await page.waitForFunction(()=>document.readyState==='complete'&&document.querySelector('#refreshUi')?.textContent==='UI 업데이트 테스트'&&typeof document.querySelector('#navPersonal')?.onclick==='function'&&document.querySelectorAll('#tileNav button').length===9,null,{timeout:120000});
