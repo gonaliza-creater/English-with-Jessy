@@ -70,9 +70,9 @@ const fs=require('node:fs');
   await page.locator('#navPersonal').click();
   await page.locator('#list article').filter({hasText:'A personal test sentence.'}).waitFor({state:'visible',timeout:15000});
   assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count(),'Saved personal row must also render after initialization');
+  await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
+  assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
+  await require('./check-repeat.cjs')(page);
  }finally{fs.writeFileSync('sw.js',oldWorker);fs.writeFileSync('index.html',oldHtml)}
- await context.setOffline(true);await page.reload({waitUntil:'load'});assert.equal(await page.locator('#tileNav button').count(),9);await page.locator('#navPersonal').click();assert(await page.locator('#list article').filter({hasText:'A personal test sentence.'}).count());
- assert.deepEqual(errors,[]); console.log('PASS: 9 tiles, hierarchical back, search, voice mock, repeat speech mock, rate, failure, review, daily goal, personal persistence, SW controller, automatic update, offline reload; no uncaught errors');
- await require('./check-repeat.cjs')(page);
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
